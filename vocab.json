@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026-12-21.1",
+  "version": "2026-12-21.2",
   "words": [
     {
       "word": "reluctant",
@@ -18553,6 +18553,138 @@
       "syn": "",
       "ant": "",
       "test": ""
+    },
+    {
+      "word": "disheartened",
+      "pos": "adj.",
+      "meaning": "灰心的；气馁的",
+      "example": "She felt disheartened after several unsuccessful attempts.",
+      "family": "dishearten (v.), heartening (adj.), disheartening (adj.)",
+      "syn": "discouraged, dejected",
+      "ant": "encouraged, hopeful",
+      "test": "The disheartened team decided to practise harder.",
+      "root": "dis-（使相反）+ heart（心）+ -en + -ed"
+    },
+    {
+      "word": "exasperate",
+      "pos": "v.",
+      "meaning": "使恼火；使极度烦躁",
+      "example": "Repeated interruptions can exasperate even a patient teacher.",
+      "family": "exasperation (n.), exasperated (adj.), exasperating (adj.)",
+      "syn": "irritate, infuriate",
+      "ant": "soothe, calm",
+      "test": "The constant delays began to exasperate the passengers.",
+      "root": "-ation：名词后缀（exasperation）"
+    },
+    {
+      "word": "ambivalent",
+      "pos": "adj.",
+      "meaning": "矛盾的；感到又喜欢又不喜欢的",
+      "example": "Maya was ambivalent about moving to a new school.",
+      "family": "ambivalence (n.), ambivalently (adv.)",
+      "syn": "conflicted, undecided",
+      "ant": "certain, unequivocal",
+      "test": "He felt ambivalent about accepting the leadership role.",
+      "root": "ambi-（两边）"
+    },
+    {
+      "word": "resourceful",
+      "pos": "adj.",
+      "meaning": "足智多谋的；善于随机应变的",
+      "example": "The resourceful pupils found a way to finish the project without scissors.",
+      "family": "resource (n.), resourcefulness (n.), resourcefully (adv.)",
+      "syn": "ingenious, inventive",
+      "ant": "unimaginative, helpless",
+      "test": "A resourceful volunteer turned old boxes into useful storage containers.",
+      "root": "resource（资源）+ -ful（具有……的）"
+    },
+    {
+      "word": "perseverance",
+      "pos": "n.",
+      "meaning": "毅力；坚持不懈",
+      "example": "Her perseverance helped her improve her English despite early setbacks.",
+      "family": "persevere (v.), persevering (adj.)",
+      "syn": "persistence, determination",
+      "ant": "inconstancy, surrender",
+      "test": "Success in the competition required patience and perseverance.",
+      "root": "persevere + -ance（名词后缀）"
+    },
+    {
+      "word": "eloquence",
+      "pos": "n.",
+      "meaning": "口才；雄辩；富于感染力的表达",
+      "example": "His eloquence held the audience's attention throughout the speech.",
+      "family": "eloquent (adj.), eloquently (adv.)",
+      "syn": "expressiveness, fluency",
+      "ant": "inarticulateness",
+      "test": "The speaker impressed the judges with her eloquence and clarity.",
+      "root": "-ence（名词后缀）"
+    },
+    {
+      "word": "implausible",
+      "pos": "adj.",
+      "meaning": "难以置信的；不太可能的",
+      "example": "The detective found his explanation implausible.",
+      "family": "plausible (adj.), plausibility (n.), implausibly (adv.)",
+      "syn": "unlikely, unbelievable",
+      "ant": "plausible, credible",
+      "test": "The excuse sounded implausible because the witnesses told a different story.",
+      "root": "im-（不）+ plausible（貌似可信的）"
+    },
+    {
+      "word": "discernment",
+      "pos": "n.",
+      "meaning": "辨别力；判断力",
+      "example": "Choosing reliable information requires discernment.",
+      "family": "discern (v.), discerning (adj.), discernible (adj.)",
+      "syn": "judgement, insight",
+      "ant": "indiscrimination",
+      "test": "The editor showed discernment when selecting the strongest arguments.",
+      "root": "discern（辨别）+ -ment（名词后缀）"
+    },
+    {
+      "word": "unequivocal",
+      "pos": "adj.",
+      "meaning": "明确的；毫不含糊的",
+      "example": "The principal gave an unequivocal answer to our question.",
+      "family": "equivocal (adj.), unequivocally (adv.), equivocate (v.)",
+      "syn": "unambiguous, definite",
+      "ant": "ambiguous, equivocal",
+      "test": "The rules offered unequivocal guidance on how to report the problem.",
+      "root": "un-（不）+ equivocal（含糊的）"
+    },
+    {
+      "word": "unfathomable",
+      "pos": "adj.",
+      "meaning": "难以理解的；深不可测的",
+      "example": "The sudden change in his behaviour seemed unfathomable to his friends.",
+      "family": "fathom (v.), fathomable (adj.)",
+      "syn": "incomprehensible, mysterious",
+      "ant": "comprehensible, intelligible",
+      "test": "To the young narrator, the stranger's decision was unfathomable.",
+      "root": "un-（不）+ fathom（理解）+ -able（能够……的）"
+    },
+    {
+      "word": "disintegrate",
+      "pos": "v.",
+      "meaning": "瓦解；分解；崩溃",
+      "example": "The old paper began to disintegrate when exposed to moisture.",
+      "family": "disintegration (n.), integrate (v.), integration (n.)",
+      "syn": "crumble, break apart",
+      "ant": "integrate, consolidate",
+      "test": "Without maintenance, the abandoned structure began to disintegrate.",
+      "root": "dis-（分开）+ integrate（使成为整体）"
+    },
+    {
+      "word": "relentless",
+      "pos": "adj.",
+      "meaning": "持续不断的；不屈不挠的；无情的",
+      "example": "Relentless rain made the journey difficult for the hikers.",
+      "family": "relent (v.), relentlessly (adv.), relentlessness (n.)",
+      "syn": "unceasing, persistent",
+      "ant": "intermittent, yielding",
+      "test": "Her relentless effort eventually paid off at the final competition.",
+      "root": "relent（缓和；松动）+ -less（没有……的）"
     }
   ]
 }
