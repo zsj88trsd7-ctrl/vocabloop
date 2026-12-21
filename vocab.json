@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026-12-21.2",
+  "version": "2026-12-21.3",
   "words": [
     {
       "word": "reluctant",
@@ -43,7 +43,8 @@
       "family": "deterioration (n.)",
       "syn": "worsen, decline",
       "ant": "improve, recover",
-      "test": "Without repairs, the building will deteriorate."
+      "test": "Without repairs, the building will deteriorate.",
+      "root": "deterior-（较坏的词干）+ -ate（动词后缀）；deterioration（恶化）"
     },
     {
       "word": "inevitable",
@@ -65,7 +66,8 @@
       "family": "meticulously (adv.), meticulousness (n.)",
       "syn": "careful, thorough",
       "ant": "careless, sloppy",
-      "test": "The editor was meticulous when checking the report."
+      "test": "The editor was meticulous when checking the report.",
+      "root": "meticul-（整体词干）+ -ous（形容词后缀）；meticulously（一丝不苟地）"
     },
     {
       "word": "indignant",
@@ -75,7 +77,8 @@
       "family": "indignation (n.), indignantly (adv.)",
       "syn": "outraged, resentful",
       "ant": "unconcerned, accepting",
-      "test": "The pupils were indignant about the unfair rule."
+      "test": "The pupils were indignant about the unfair rule.",
+      "root": "in-（不）+ dign-（值得、尊严）+ -ant；因受到不公而愤慨"
     },
     {
       "word": "subtle",
@@ -85,7 +88,8 @@
       "family": "subtlety (n.), subtly (adv.)",
       "syn": "slight, understated",
       "ant": "obvious, blatant",
-      "test": "A subtle hint helped us solve the puzzle."
+      "test": "A subtle hint helped us solve the puzzle.",
+      "root": "subtle（整体词干，不强拆）；subtlety（微妙之处）"
     },
     {
       "word": "overwhelmed",
@@ -95,7 +99,8 @@
       "family": "overwhelm (v.), overwhelming (adj.)",
       "syn": "overcome, swamped",
       "ant": "composed, calm",
-      "test": "I felt overwhelmed by the unexpected news."
+      "test": "I felt overwhelmed by the unexpected news.",
+      "root": "over-（过度）+ whelm（吞没）+ -ed（状态）"
     },
     {
       "word": "compassionate",
@@ -116,7 +121,8 @@
       "family": "alleviation (n.)",
       "syn": "ease, relieve",
       "ant": "aggravate, intensify",
-      "test": "The new measures may alleviate traffic congestion."
+      "test": "The new measures may alleviate traffic congestion.",
+      "root": "lev-（轻）+ -ate（动词后缀）；使负担变轻"
     },
     {
       "word": "detrimental",
@@ -137,7 +143,8 @@
       "family": "profoundly (adv.), profundity (n.)",
       "syn": "deep, intense",
       "ant": "superficial, shallow",
-      "test": "The discovery had a profound effect on science."
+      "test": "The discovery had a profound effect on science.",
+      "root": "profound（整体词干，意为深刻）；profound + -ly 构成副词"
     },
     {
       "word": "ambiguous",
@@ -169,7 +176,8 @@
       "family": "scepticism (n.), sceptically (adv.)",
       "syn": "doubtful, unconvinced",
       "ant": "convinced, trusting",
-      "test": "The scientist was sceptical about the results."
+      "test": "The scientist was sceptical about the results.",
+      "root": "sceptic（怀疑者）+ -al（形容词后缀）；scepticism（怀疑态度）"
     },
     {
       "word": "exacerbate",
@@ -190,7 +198,8 @@
       "family": "daunt (v.), undaunted (adj.)",
       "syn": "intimidating, formidable",
       "ant": "encouraging, manageable",
-      "test": "Speaking before a large crowd seemed daunting."
+      "test": "Speaking before a large crowd seemed daunting.",
+      "root": "daunt（使畏惧）+ -ing（具有某种影响的）；un- + daunted（不畏惧）"
     },
     {
       "word": "complacent",
@@ -200,7 +209,8 @@
       "family": "complacency (n.), complacently (adv.)",
       "syn": "self-satisfied, smug",
       "ant": "vigilant, concerned",
-      "test": "The team became complacent after its early victories."
+      "test": "The team became complacent after its early victories.",
+      "root": "plac-（使满意）+ -ent（形容词后缀）；complacency（自满）"
     },
     {
       "word": "undermine",
@@ -217,415 +227,484 @@
       "word": "bewildered",
       "pos": "adj.",
       "meaning": "困惑的",
-      "example": "He looked bewildered by the instructions."
+      "example": "He looked bewildered by the instructions.",
+      "root": "bewilder（使迷惑）+ -ed（感到……的）；bewilderment（困惑）"
     },
     {
       "word": "hostile",
       "pos": "adj.",
       "meaning": "敌对的",
-      "example": "The crowd became hostile."
+      "example": "The crowd became hostile.",
+      "root": "hostile（敌对的；整体词干）；hostility（敌意）"
     },
     {
       "word": "contemplate",
       "pos": "v.",
       "meaning": "深思",
-      "example": "She began to contemplate her future."
+      "example": "She began to contemplate her future.",
+      "root": "contemplate（仔细思考；整体词干）；contemplat- + -ion → contemplation"
     },
     {
       "word": "plausible",
       "pos": "adj.",
       "meaning": "貌似合理的",
-      "example": "His explanation sounded plausible."
+      "example": "His explanation sounded plausible.",
+      "root": "plaus-（认可、赞许的词干）+ -ible（可以……的）"
     },
     {
       "word": "impartial",
       "pos": "adj.",
       "meaning": "公正的",
-      "example": "A judge must remain impartial."
+      "example": "A judge must remain impartial.",
+      "root": "im-（不）+ partial（偏袒的）；partiality（偏袒）"
     },
     {
       "word": "scrutinise",
       "pos": "v.",
       "meaning": "仔细审查",
-      "example": "They will scrutinise the proposal."
+      "example": "They will scrutinise the proposal.",
+      "root": "scrutiny（仔细审视）与 scrutinise 同词族；-ise（动词后缀）"
     },
     {
       "word": "eloquent",
       "pos": "adj.",
       "meaning": "雄辩的",
-      "example": "She gave an eloquent speech."
+      "example": "She gave an eloquent speech.",
+      "root": "loqu-（说话）是相关拉丁词根；eloquence（雄辩）"
     },
     {
       "word": "coherent",
       "pos": "adj.",
       "meaning": "连贯的",
-      "example": "His argument was coherent."
+      "example": "His argument was coherent.",
+      "root": "co-（共同）+ her-/haer-（黏附、连接的词根）+ -ent"
     },
     {
       "word": "arduous",
       "pos": "adj.",
       "meaning": "艰巨的",
-      "example": "It was an arduous journey."
+      "example": "It was an arduous journey.",
+      "root": "ardu-（艰难、陡峭的词干）+ -ous（形容词后缀）"
     },
     {
       "word": "feasible",
       "pos": "adj.",
       "meaning": "可行的",
-      "example": "The plan is feasible."
+      "example": "The plan is feasible.",
+      "root": "feas-（做、实行的词干）+ -ible（能够……的）"
     },
     {
       "word": "nostalgic",
       "pos": "adj.",
       "meaning": "怀旧的",
-      "example": "The photograph made her nostalgic."
+      "example": "The photograph made her nostalgic.",
+      "root": "nostalgia（怀旧）+ -ic（形容词后缀，去掉词尾 a）"
     },
     {
       "word": "bleak",
       "pos": "adj.",
       "meaning": "暗淡无望的",
-      "example": "The future appeared bleak."
+      "example": "The future appeared bleak.",
+      "root": "bleak（整体基础词，不强拆）；bleakly（暗淡地）"
     },
     {
       "word": "defiant",
       "pos": "adj.",
       "meaning": "反抗的",
-      "example": "He remained defiant."
+      "example": "He remained defiant.",
+      "root": "defy（反抗）的相关词干 defi- + -ant（形容词后缀）；defiance"
     },
     {
       "word": "remorseful",
       "pos": "adj.",
       "meaning": "懊悔的",
-      "example": "She felt remorseful after the argument."
+      "example": "She felt remorseful after the argument.",
+      "root": "remorse（悔恨）+ -ful（充满……的）"
     },
     {
       "word": "apathetic",
       "pos": "adj.",
       "meaning": "漠不关心的",
-      "example": "The audience seemed apathetic."
+      "example": "The audience seemed apathetic.",
+      "root": "a-（无）+ path-（感受、情感）+ -etic（形容词后缀）"
     },
     {
       "word": "conspicuous",
       "pos": "adj.",
       "meaning": "显眼的",
-      "example": "His absence was conspicuous."
+      "example": "His absence was conspicuous.",
+      "root": "spic-/spec-（看）为相关词根；-ous（形容词后缀）"
     },
     {
       "word": "inadvertent",
       "pos": "adj.",
       "meaning": "无意的",
-      "example": "It was an inadvertent error."
+      "example": "It was an inadvertent error.",
+      "root": "in-（不）+ advert-（注意；转向的词干）+ -ent"
     },
     {
       "word": "pragmatic",
       "pos": "adj.",
       "meaning": "务实的",
-      "example": "We need a pragmatic approach."
+      "example": "We need a pragmatic approach.",
+      "root": "pragmat-（行动、实际事务的词干）+ -ic（形容词后缀）"
     },
     {
       "word": "incessant",
       "pos": "adj.",
       "meaning": "不停的",
-      "example": "The incessant noise disturbed us."
+      "example": "The incessant noise disturbed us.",
+      "root": "in-（不）+ cess-（停止）+ -ant（形容词后缀）"
     },
     {
       "word": "frivolous",
       "pos": "adj.",
       "meaning": "轻率的",
-      "example": "He dismissed the frivolous complaint."
+      "example": "He dismissed the frivolous complaint.",
+      "root": "frivol-（轻率、无足轻重的词干）+ -ous；frivolity（轻浮）"
     },
     {
       "word": "mitigate",
       "pos": "v.",
       "meaning": "减轻",
-      "example": "Trees can mitigate urban heat."
+      "example": "Trees can mitigate urban heat.",
+      "root": "mitig-（缓和的词干）+ -ate（动词后缀）；mitigation（缓解）"
     },
     {
       "word": "foster",
       "pos": "v.",
       "meaning": "培养",
-      "example": "Schools should foster curiosity."
+      "example": "Schools should foster curiosity.",
+      "root": "foster（整体基础词，不强拆）；fostering（促进）"
     },
     {
       "word": "impede",
       "pos": "v.",
       "meaning": "阻碍",
-      "example": "Poor communication may impede progress."
+      "example": "Poor communication may impede progress.",
+      "root": "ped-（脚）为词源相关词根；im-（进入、在……中），原有使脚受阻之意"
     },
     {
       "word": "advocate",
       "pos": "v.",
       "meaning": "提倡",
-      "example": "Teachers advocate independent learning."
+      "example": "Teachers advocate independent learning.",
+      "root": "voc-（呼唤、声音）是相关词根；advocacy（倡导）"
     },
     {
       "word": "rectify",
       "pos": "v.",
       "meaning": "纠正",
-      "example": "We must rectify the error."
+      "example": "We must rectify the error.",
+      "root": "rect-（正确、直的）+ -ify（使成为）"
     },
     {
       "word": "convey",
       "pos": "v.",
       "meaning": "传达",
-      "example": "Words can convey emotions."
+      "example": "Words can convey emotions.",
+      "root": "convey（传送；整体词干）；conveyance（传送）"
     },
     {
       "word": "discern",
       "pos": "v.",
       "meaning": "辨别",
-      "example": "It was difficult to discern his intentions."
+      "example": "It was difficult to discern his intentions.",
+      "root": "cern-（辨别、筛选）为相关词根；dis-（分开）"
     },
     {
       "word": "reconcile",
       "pos": "v.",
       "meaning": "调和",
-      "example": "They tried to reconcile their differences."
+      "example": "They tried to reconcile their differences.",
+      "root": "re-（重新）+ reconcile 的词干 concil-（使和解）；reconciliation"
     },
     {
       "word": "substantiate",
       "pos": "v.",
       "meaning": "证实",
-      "example": "Evidence can substantiate your claim."
+      "example": "Evidence can substantiate your claim.",
+      "root": "substanti-（实质、事实依据）+ -ate（使……）；substantiation"
     },
     {
       "word": "compelling",
       "pos": "adj.",
       "meaning": "有说服力的",
-      "example": "She presented a compelling argument."
+      "example": "She presented a compelling argument.",
+      "root": "compel（驱使、迫使）+ -ing；compulsion（强制）"
     },
     {
       "word": "abrupt",
       "pos": "adj.",
       "meaning": "突然的",
-      "example": "His abrupt departure surprised us."
+      "example": "His abrupt departure surprised us.",
+      "root": "ab-（离开）+ rupt-（断裂）；abruptly（突然地）"
     },
     {
       "word": "absurd",
       "pos": "adj.",
       "meaning": "荒谬的",
-      "example": "The accusation was absurd."
+      "example": "The accusation was absurd.",
+      "root": "absurd（整体词干，不强拆）；absurdity（荒唐）"
     },
     {
       "word": "abundant",
       "pos": "adj.",
       "meaning": "丰富的",
-      "example": "The region has abundant resources."
+      "example": "The region has abundant resources.",
+      "root": "abund-（充裕的词干）+ -ant（形容词后缀）；abundance"
     },
     {
       "word": "accessible",
       "pos": "adj.",
       "meaning": "易获得的",
-      "example": "Education should be accessible to everyone."
+      "example": "Education should be accessible to everyone.",
+      "root": "access（进入、获取）+ -ible（可以……的）"
     },
     {
       "word": "accommodate",
       "pos": "v.",
       "meaning": "容纳",
-      "example": "The hall can accommodate hundreds of people."
+      "example": "The hall can accommodate hundreds of people.",
+      "root": "accommodate（整体词干）；accommodat- + -ion → accommodation（住宿、调适）"
     },
     {
       "word": "accumulate",
       "pos": "v.",
       "meaning": "积累",
-      "example": "Dust can accumulate on shelves."
+      "example": "Dust can accumulate on shelves.",
+      "root": "cumul-（堆积）+ -ate（动词后缀）；ac- 为词首同化形式"
     },
     {
       "word": "acknowledge",
       "pos": "v.",
       "meaning": "承认",
-      "example": "We must acknowledge our mistakes."
+      "example": "We must acknowledge our mistakes.",
+      "root": "acknowledge（承认；整体词干）；acknowledgement（承认）"
     },
     {
       "word": "acquaintance",
       "pos": "n.",
       "meaning": "熟人",
-      "example": "An acquaintance offered her advice."
+      "example": "An acquaintance offered her advice.",
+      "root": "acquaint（使熟悉）+ -ance（名词后缀）"
     },
     {
       "word": "acute",
       "pos": "adj.",
       "meaning": "严重的",
-      "example": "The village faced an acute shortage of water."
+      "example": "The village faced an acute shortage of water.",
+      "root": "acute（整体词干；尖锐、严重）；acutely（强烈地）"
     },
     {
       "word": "adapt",
       "pos": "v.",
       "meaning": "适应",
-      "example": "Children often adapt to change."
+      "example": "Children often adapt to change.",
+      "root": "apt-（合适）是相关词根；ad-（朝向）；adaptation（适应）"
     },
     {
       "word": "adept",
       "pos": "adj.",
       "meaning": "擅长的",
-      "example": "She is adept at solving problems."
+      "example": "She is adept at solving problems.",
+      "root": "adept（娴熟的；整体词干）；adeptly（熟练地）"
     },
     {
       "word": "adequate",
       "pos": "adj.",
       "meaning": "足够的",
-      "example": "Everyone needs adequate rest."
+      "example": "Everyone needs adequate rest.",
+      "root": "equ-（相等、相称的词源）为相关词根；adequacy（充足）"
     },
     {
       "word": "adverse",
       "pos": "adj.",
       "meaning": "不利的",
-      "example": "The event continued despite adverse weather."
+      "example": "The event continued despite adverse weather.",
+      "root": "ad-（朝向、对着）+ vers-（转向）；adversity（逆境）"
     },
     {
       "word": "affluent",
       "pos": "adj.",
       "meaning": "富裕的",
-      "example": "They lived in an affluent neighbourhood."
+      "example": "They lived in an affluent neighbourhood.",
+      "root": "flu-/fluent-（流动）为相关词根；affluence（富裕）"
     },
     {
       "word": "aggravate",
       "pos": "v.",
       "meaning": "加重",
-      "example": "Noise may aggravate the situation."
+      "example": "Noise may aggravate the situation.",
+      "root": "grav-（重）+ -ate（动词后缀）；aggravation（加重）"
     },
     {
       "word": "agitated",
       "pos": "adj.",
       "meaning": "焦躁的",
-      "example": "He became agitated while waiting."
+      "example": "He became agitated while waiting.",
+      "root": "agitate（使不安、搅动）+ -ed（状态）；agitation（焦躁）"
     },
     {
       "word": "alienate",
       "pos": "v.",
       "meaning": "使疏远",
-      "example": "Harsh remarks can alienate friends."
+      "example": "Harsh remarks can alienate friends.",
+      "root": "alien（陌生的、疏远的）+ -ate（使……）"
     },
     {
       "word": "allocate",
       "pos": "v.",
       "meaning": "分配",
-      "example": "Schools allocate funds to different activities."
+      "example": "Schools allocate funds to different activities.",
+      "root": "loc-（位置）为词根；allocat- + -ion → allocation（分配）"
     },
     {
       "word": "allude",
       "pos": "v.",
       "meaning": "暗指",
-      "example": "The author may allude to past events."
+      "example": "The author may allude to past events.",
+      "root": "lud-（玩、戏弄）是词源相关词根；allusion（暗指）"
     },
     {
       "word": "altruistic",
       "pos": "adj.",
       "meaning": "无私的",
-      "example": "Her altruistic actions inspired others."
+      "example": "Her altruistic actions inspired others.",
+      "root": "altruism（利他主义）的词干 altru- + -istic（形容词后缀）"
     },
     {
       "word": "amend",
       "pos": "v.",
       "meaning": "修订",
-      "example": "The council agreed to amend the rules."
+      "example": "The council agreed to amend the rules.",
+      "root": "amend（改正、修订；整体词干）+ -ment → amendment（修订）"
     },
     {
       "word": "amiable",
       "pos": "adj.",
       "meaning": "和蔼的",
-      "example": "Our new neighbour was amiable."
+      "example": "Our new neighbour was amiable.",
+      "root": "ami-（友爱、爱）为相关词干；-able（形容词后缀）"
     },
     {
       "word": "ample",
       "pos": "adj.",
       "meaning": "充足的",
-      "example": "We had ample time to prepare."
+      "example": "We had ample time to prepare.",
+      "root": "ample（宽广、充足；整体词干）；amply（充分地）"
     },
     {
       "word": "analogy",
       "pos": "n.",
       "meaning": "类比",
-      "example": "The teacher used an analogy to explain the concept."
+      "example": "The teacher used an analogy to explain the concept.",
+      "root": "analog-（相似、对应的词干）+ -y（名词形式）；analogous（类似的）"
     },
     {
       "word": "animosity",
       "pos": "n.",
       "meaning": "敌意",
-      "example": "There was animosity between the rivals."
+      "example": "There was animosity between the rivals.",
+      "root": "animos-（敌意的词干）+ -ity（名词后缀）"
     },
     {
       "word": "anticipate",
       "pos": "v.",
       "meaning": "预料",
-      "example": "We anticipate several challenges."
+      "example": "We anticipate several challenges.",
+      "root": "anticipat-（预期、预先考虑的词干）+ -e；anticipation（期待）"
     },
     {
       "word": "appease",
       "pos": "v.",
       "meaning": "安抚",
-      "example": "He tried to appease the angry customers."
+      "example": "He tried to appease the angry customers.",
+      "root": "appease（平息；整体词干）；-ment → appeasement（安抚）"
     },
     {
       "word": "arbitrary",
       "pos": "adj.",
       "meaning": "任意的",
-      "example": "The decision seemed arbitrary."
+      "example": "The decision seemed arbitrary.",
+      "root": "arbitr-（判断、裁决的相关词根）+ -ary（形容词后缀）"
     },
     {
       "word": "articulate",
       "pos": "v.",
       "meaning": "清楚表达",
-      "example": "She could articulate her concerns."
+      "example": "She could articulate her concerns.",
+      "root": "articul-（连接、关节的相关词干）+ -ate；articulation（表达）"
     },
     {
       "word": "aspiration",
       "pos": "n.",
       "meaning": "志向",
-      "example": "Her aspiration was to become a doctor."
+      "example": "Her aspiration was to become a doctor.",
+      "root": "aspire（渴望）+ -ation（名词后缀，词干变化为 aspir-）"
     },
     {
       "word": "assertive",
       "pos": "adj.",
       "meaning": "坚定自信的",
-      "example": "Be assertive without being rude."
+      "example": "Be assertive without being rude.",
+      "root": "assert（坚定主张）+ -ive（具有……特点的）"
     },
     {
       "word": "assess",
       "pos": "v.",
       "meaning": "评估",
-      "example": "We need to assess the risks."
+      "example": "We need to assess the risks.",
+      "root": "assess（评估；整体词干）+ -ment → assessment"
     },
     {
       "word": "astounded",
       "pos": "adj.",
       "meaning": "震惊的",
-      "example": "They were astounded by the result."
+      "example": "They were astounded by the result.",
+      "root": "astound（使震惊）+ -ed（感到……的）"
     },
     {
       "word": "attain",
       "pos": "v.",
       "meaning": "达到",
-      "example": "Practice helps us attain our goals."
+      "example": "Practice helps us attain our goals.",
+      "root": "attain（达到；整体词干）+ -able → attainable（可实现的）"
     },
     {
       "word": "attribute",
       "pos": "v.",
       "meaning": "归因于",
-      "example": "They attribute the success to teamwork."
+      "example": "They attribute the success to teamwork.",
+      "root": "tribut-（给予、分配）为词根；at- 是 ad- 的同化形式；attribution（归因）"
     },
     {
       "word": "authentic",
       "pos": "adj.",
       "meaning": "真实的",
-      "example": "The account seemed authentic."
+      "example": "The account seemed authentic.",
+      "root": "authent-（真实、原本的词干）+ -ic（形容词后缀）；authenticity（真实性）"
     },
     {
       "word": "aversion",
       "pos": "n.",
       "meaning": "厌恶",
-      "example": "He had an aversion to loud noises."
+      "example": "He had an aversion to loud noises.",
+      "root": "a-（远离）+ vers-（转向）+ -ion（名词后缀）；avert（避开）"
     },
     {
       "word": "avid",
       "pos": "adj.",
       "meaning": "热衷的",
-      "example": "She is an avid reader."
+      "example": "She is an avid reader.",
+      "root": "avid（热切的；整体词干）；avidly（热切地）"
     },
     {
       "word": "barrier",
       "pos": "n.",
       "meaning": "障碍",
-      "example": "Language can be a barrier to communication."
+      "example": "Language can be a barrier to communication.",
+      "root": "bar（阻拦）为相关基础词；barrier（阻碍物）"
     },
     {
       "word": "benevolent",
@@ -638,127 +717,148 @@
       "word": "biased",
       "pos": "adj.",
       "meaning": "有偏见的",
-      "example": "The report appeared biased."
+      "example": "The report appeared biased.",
+      "root": "bias（偏见）+ -ed（有……的）；unbiased（无偏见的）"
     },
     {
       "word": "bitter",
       "pos": "adj.",
       "meaning": "怨恨的",
-      "example": "He felt bitter about the unfair decision."
+      "example": "He felt bitter about the unfair decision.",
+      "root": "bitter（整体基础词，不强拆）；bitterness（苦涩、怨恨）"
     },
     {
       "word": "blatant",
       "pos": "adj.",
       "meaning": "公然的",
-      "example": "It was a blatant disregard for the rules."
+      "example": "It was a blatant disregard for the rules.",
+      "root": "blatant（公然的；整体词干）；blatantly（公然地）"
     },
     {
       "word": "bolster",
       "pos": "v.",
       "meaning": "增强",
-      "example": "Encouragement can bolster confidence."
+      "example": "Encouragement can bolster confidence.",
+      "root": "bolster（支撑、增强；整体基础词，不强拆）"
     },
     {
       "word": "brevity",
       "pos": "n.",
       "meaning": "简洁",
-      "example": "The speech was praised for its brevity."
+      "example": "The speech was praised for its brevity.",
+      "root": "brev-（短）+ -ity（名词后缀）；brief（简短的）为相关词"
     },
     {
       "word": "brittle",
       "pos": "adj.",
       "meaning": "易碎的",
-      "example": "The old paper was brittle."
+      "example": "The old paper was brittle.",
+      "root": "brittle（脆的；整体基础词，不强拆）；brittleness（脆性）"
     },
     {
       "word": "burdensome",
       "pos": "adj.",
       "meaning": "繁重的",
-      "example": "The extra duties became burdensome."
+      "example": "The extra duties became burdensome.",
+      "root": "burden（负担）+ -some（具有……性质的）"
     },
     {
       "word": "candid",
       "pos": "adj.",
       "meaning": "坦率的",
-      "example": "She gave a candid account of her experience."
+      "example": "She gave a candid account of her experience.",
+      "root": "candid（坦率的；整体词干）；candour（坦率）"
     },
     {
       "word": "capricious",
       "pos": "adj.",
       "meaning": "反复无常的",
-      "example": "His capricious decisions confused the team."
+      "example": "His capricious decisions confused the team.",
+      "root": "caprice（任性、突发奇想）+ -ious（形容词后缀）"
     },
     {
       "word": "catastrophic",
       "pos": "adj.",
       "meaning": "灾难性的",
-      "example": "The flood had catastrophic consequences."
+      "example": "The flood had catastrophic consequences.",
+      "root": "catastrophe（灾难）+ -ic（形容词后缀，词尾变化）"
     },
     {
       "word": "caustic",
       "pos": "adj.",
       "meaning": "尖刻的",
-      "example": "His caustic remarks upset her."
+      "example": "His caustic remarks upset her.",
+      "root": "caust-（燃烧的相关词根）+ -ic；也比喻尖刻"
     },
     {
       "word": "cease",
       "pos": "v.",
       "meaning": "停止",
-      "example": "The noise began to cease."
+      "example": "The noise began to cease.",
+      "root": "cease（停止；整体基础词）；ceaseless（不停的，-less 表无）"
     },
     {
       "word": "cherish",
       "pos": "v.",
       "meaning": "珍惜",
-      "example": "We cherish our shared memories."
+      "example": "We cherish our shared memories.",
+      "root": "cherish（珍爱；整体词干）；cherished（珍视的）"
     },
     {
       "word": "circumvent",
       "pos": "v.",
       "meaning": "规避",
-      "example": "They tried to circumvent the restrictions."
+      "example": "They tried to circumvent the restrictions.",
+      "root": "circum-（周围、绕过）+ vent-（来）；指绕过障碍"
     },
     {
       "word": "clarify",
       "pos": "v.",
       "meaning": "澄清",
-      "example": "Could you clarify your point?"
+      "example": "Could you clarify your point?",
+      "root": "clar-（清楚）+ -ify（使成为）；clarification（澄清）"
     },
     {
       "word": "clumsy",
       "pos": "adj.",
       "meaning": "笨拙的",
-      "example": "His clumsy attempt made everyone laugh."
+      "example": "His clumsy attempt made everyone laugh.",
+      "root": "clumsy（笨拙的；整体词干）；clumsiness（笨拙）"
     },
     {
       "word": "coerce",
       "pos": "v.",
       "meaning": "强迫",
-      "example": "No one should coerce others into agreement."
+      "example": "No one should coerce others into agreement.",
+      "root": "coerce（强迫；整体词干）；coercion（强制）、coercive（强制性的）"
     },
     {
       "word": "coincide",
       "pos": "v.",
       "meaning": "同时发生",
-      "example": "The festival may coincide with our holiday."
+      "example": "The festival may coincide with our holiday.",
+      "root": "co-（共同）+ incid-（发生的词干）；coincidence（巧合）"
     },
     {
       "word": "collaborate",
       "pos": "v.",
       "meaning": "合作",
-      "example": "Students collaborate on the project."
+      "example": "Students collaborate on the project.",
+      "root": "col-（共同，com- 的变化形式）+ labor-（劳动）+ -ate"
     },
     {
       "word": "commence",
       "pos": "v.",
       "meaning": "开始",
-      "example": "The ceremony will commence at noon."
+      "example": "The ceremony will commence at noon.",
+      "root": "commence（开始；整体词干）+ -ment → commencement（开始）"
     },
     {
       "word": "commend",
       "pos": "v.",
       "meaning": "称赞",
-      "example": "Teachers commend her dedication."
+      "example": "Teachers commend her dedication.",
+      "root": "commend（称赞；整体词干）；commendation（赞许）"
     },
     {
       "word": "commotion",
