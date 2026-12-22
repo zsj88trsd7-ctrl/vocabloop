@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026-12-21.4",
+  "version": "2026-12-22.1",
   "words": [
     {
       "word": "reluctant",
@@ -14,7 +14,11 @@
       "root": "re-（反向）+ luct（挣扎）",
       "testExamples": [
         "Jia was reluctant to speak during the discussion.",
-        "The kitten was reluctant to leave its hiding place."
+        "The kitten was reluctant to leave its hiding place.",
+        "The boy was reluctant to leave the interesting exhibition.",
+        "She seemed reluctant to accept an unfamiliar assignment.",
+        "The committee was reluctant to change the timetable.",
+        "The pupils were reluctant to abandon their original design."
       ]
     },
     {
@@ -29,7 +33,11 @@
       "root": "ap-（朝向）+ prehend（抓住）",
       "testExamples": [
         "The pupils were apprehensive about their first oral examination.",
-        "I felt apprehensive as I approached the unfamiliar classroom."
+        "I felt apprehensive as I approached the unfamiliar classroom.",
+        "The new student felt apprehensive on the first day of school.",
+        "She was apprehensive about presenting her research.",
+        "The hikers became apprehensive as the clouds gathered.",
+        "He felt apprehensive before meeting the interview panel."
       ]
     },
     {
@@ -44,7 +52,11 @@
       "root": "re-（回）+ sil（跳）",
       "testExamples": [
         "The resilient young athlete returned to training after a setback.",
-        "These resilient plants can survive long periods without rain."
+        "These resilient plants can survive long periods without rain.",
+        "The resilient community rebuilt its library after the storm.",
+        "The resilient fabric maintained its shape after washing.",
+        "She became more resilient through years of practice.",
+        "The gardeners selected resilient plants for the exposed balcony."
       ]
     },
     {
@@ -75,7 +87,11 @@
       "root": "in-（不）+ evit（避开）+ -able（能够）",
       "testExamples": [
         "Some mistakes are inevitable when learning a new language.",
-        "A change in plans became inevitable when the hall closed."
+        "A change in plans became inevitable when the hall closed.",
+        "With so many deadlines, some scheduling conflicts were inevitable.",
+        "The coach accepted that occasional setbacks were inevitable.",
+        "A certain amount of wear is inevitable with daily use.",
+        "As the town expanded, changes to its transport network became inevitable."
       ]
     },
     {
@@ -1044,13 +1060,15 @@
       "word": "commotion",
       "pos": "n.",
       "meaning": "骚动",
-      "example": "A sudden commotion interrupted the lesson."
+      "example": "A sudden commotion interrupted the lesson.",
+      "root": "com-（共同）+ mot（移动，见 motion）+ -ion（名词）；骚动"
     },
     {
       "word": "compatible",
       "pos": "adj.",
       "meaning": "相容的",
-      "example": "Their goals were compatible."
+      "example": "Their goals were compatible.",
+      "root": "compat-（相容，源自拉丁 compatī，表示共同承受）+ -ible（能够……的）；记 compatibility。"
     },
     {
       "word": "competent",
@@ -1064,128 +1082,153 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "A competent guide led us through the nature reserve.",
-        "The manager needed someone competent to supervise the event."
-      ]
+        "The manager needed someone competent to supervise the event.",
+        "The competent assistant organised the files before noon.",
+        "A competent editor notices inconsistencies in a draft.",
+        "The librarian was competent at resolving technical issues.",
+        "After months of practice, he became a competent pianist."
+      ],
+      "root": "compet-（争取、合适，和 compete 同源）+ -ent（形容词）"
     },
     {
       "word": "compile",
       "pos": "v.",
       "meaning": "汇编",
-      "example": "We will compile the results."
+      "example": "We will compile the results.",
+      "root": "整体词干 compile（汇集、编纂），来自拉丁 compilare；记 compilation / compiler，不按现代 pile 强拆。"
     },
     {
       "word": "complement",
       "pos": "v.",
       "meaning": "补充",
-      "example": "The illustrations complement the text."
+      "example": "The illustrations complement the text.",
+      "root": "comple-（填满、完成，和 complete 同源）+ -ment（名词）；补足物"
     },
     {
       "word": "complexity",
       "pos": "n.",
       "meaning": "复杂性",
-      "example": "He underestimated the complexity of the task."
+      "example": "He underestimated the complexity of the task.",
+      "root": "complex（复杂的）+ -ity（性质）"
     },
     {
       "word": "comply",
       "pos": "v.",
       "meaning": "遵守",
-      "example": "Everyone must comply with the rules."
+      "example": "Everyone must comply with the rules.",
+      "root": "整体词干 comply（遵从）；可记 compliance 与 compliant，历史形式不宜硬拆"
     },
     {
       "word": "composure",
       "pos": "n.",
       "meaning": "镇定",
-      "example": "She maintained her composure."
+      "example": "She maintained her composure.",
+      "root": "compose（使平静、组织）+ -ure（状态）；镇定"
     },
     {
       "word": "comprehensive",
       "pos": "adj.",
       "meaning": "全面的",
-      "example": "The report was comprehensive."
+      "example": "The report was comprehensive.",
+      "root": "comprehend（理解、包含）对应 comprehens- + -ive（具有……性质）"
     },
     {
       "word": "compromise",
       "pos": "n.",
       "meaning": "妥协",
-      "example": "They reached a compromise."
+      "example": "They reached a compromise.",
+      "root": "com-（共同）+ promise（承诺）；共同承诺引申为妥协"
     },
     {
       "word": "conceal",
       "pos": "v.",
       "meaning": "隐藏",
-      "example": "He tried to conceal his disappointment."
+      "example": "He tried to conceal his disappointment.",
+      "root": "整体词干 conceal（隐藏）；历史来源与拉丁 celare（隐藏）有关"
     },
     {
       "word": "concede",
       "pos": "v.",
       "meaning": "承认",
-      "example": "She had to concede that he was right."
+      "example": "She had to concede that he was right.",
+      "root": "con-（共同、加强）+ ced（走、让步）；承认或让步"
     },
     {
       "word": "conceited",
       "pos": "adj.",
       "meaning": "自负的",
-      "example": "His conceited attitude annoyed others."
+      "example": "His conceited attitude annoyed others.",
+      "root": "conceit（自负）+ -ed（具有……的）"
     },
     {
       "word": "concise",
       "pos": "adj.",
       "meaning": "简洁的",
-      "example": "Keep your explanation concise."
+      "example": "Keep your explanation concise.",
+      "root": "con-（加强）+ cis（切，和 incision 同源）；删去多余，简明"
     },
     {
       "word": "condemn",
       "pos": "v.",
       "meaning": "谴责",
-      "example": "Many people condemn discrimination."
+      "example": "Many people condemn discrimination.",
+      "root": "con-（加强）+ demn（来自拉丁 damnare，判罪）；谴责"
     },
     {
       "word": "condescending",
       "pos": "adj.",
       "meaning": "居高临下的",
-      "example": "His condescending tone irritated her."
+      "example": "His condescending tone irritated her.",
+      "root": "condescend（屈尊、俯就）+ -ing；con- + descend（下降）"
     },
     {
       "word": "confide",
       "pos": "v.",
       "meaning": "吐露心事",
-      "example": "She chose to confide in a friend."
+      "example": "She chose to confide in a friend.",
+      "root": "con-（加强）+ fid（信任，见 fidelity）；信赖、吐露"
     },
     {
       "word": "confine",
       "pos": "v.",
       "meaning": "限制",
-      "example": "Do not confine your ideas to one example."
+      "example": "Do not confine your ideas to one example.",
+      "root": "con-（加强）+ fin（界限、终点）；限制在界限内"
     },
     {
       "word": "conform",
       "pos": "v.",
       "meaning": "遵从",
-      "example": "Some people feel pressured to conform."
+      "example": "Some people feel pressured to conform.",
+      "root": "con-（共同）+ form（形状、形式）；使符合"
     },
     {
       "word": "confront",
       "pos": "v.",
       "meaning": "面对",
-      "example": "We must confront our fears."
+      "example": "We must confront our fears.",
+      "root": "con-（共同）+ front（前面）；面对"
     },
     {
       "word": "conscientious",
       "pos": "adj.",
       "meaning": "认真负责的",
-      "example": "He is a conscientious student."
+      "example": "He is a conscientious student.",
+      "root": "conscience（良心）对应 conscient- + -ious（具有……性质）；认真尽责"
     },
     {
       "word": "consensus",
       "pos": "n.",
       "meaning": "共识",
-      "example": "The group reached a consensus."
+      "example": "The group reached a consensus.",
+      "root": "con-（共同）+ sens（感受、意见）；共识"
     },
     {
       "word": "consequence",
       "pos": "n.",
       "meaning": "后果",
-      "example": "Every decision has a consequence."
+      "example": "Every decision has a consequence.",
+      "root": "con-（共同、随）+ sequ（跟随）+ -ence（名词）；随之发生的结果"
     },
     {
       "word": "conserve",
@@ -1199,38 +1242,48 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "The volunteers designed posters encouraging residents to conserve electricity.",
-        "Careful planning helps us conserve valuable resources."
-      ]
+        "Careful planning helps us conserve valuable resources.",
+        "The gardeners collected rainwater to conserve supplies.",
+        "We switched off unused lamps to conserve energy.",
+        "The gallery uses special lighting to conserve delicate paintings.",
+        "The town developed a plan to conserve its historic buildings."
+      ],
+      "root": "con-（加强）+ serv（保持、保护，见 preserve）；保存"
     },
     {
       "word": "consolidate",
       "pos": "v.",
       "meaning": "巩固",
-      "example": "Revision helps consolidate knowledge."
+      "example": "Revision helps consolidate knowledge.",
+      "root": "con-（共同）+ solid（坚实）+ -ate（使……）；巩固"
     },
     {
       "word": "constrain",
       "pos": "v.",
       "meaning": "限制",
-      "example": "Limited funds constrain our choices."
+      "example": "Limited funds constrain our choices.",
+      "root": "con-（共同、加强）+ strain（拉紧，来自拉丁 stringere）；约束"
     },
     {
       "word": "constructive",
       "pos": "adj.",
       "meaning": "建设性的",
-      "example": "She welcomed constructive feedback."
+      "example": "She welcomed constructive feedback.",
+      "root": "construct（建造：con- + struct 堆建）+ -ive（具有……性质）"
     },
     {
       "word": "consume",
       "pos": "v.",
       "meaning": "消耗",
-      "example": "Old appliances consume more energy."
+      "example": "Old appliances consume more energy.",
+      "root": "con-（完全）+ sume（取、用，见 assume）；消耗"
     },
     {
       "word": "contempt",
       "pos": "n.",
       "meaning": "轻蔑",
-      "example": "He regarded the dishonest act with contempt."
+      "example": "He regarded the dishonest act with contempt.",
+      "root": "整体词干 contempt（轻蔑），与 contemn 同源；不宜按现代英语强拆"
     },
     {
       "word": "contradict",
@@ -1243,427 +1296,498 @@
       "word": "controversial",
       "pos": "adj.",
       "meaning": "有争议的",
-      "example": "The proposal was controversial."
+      "example": "The proposal was controversial.",
+      "root": "controversy（争议）+ -al（形容词）；历史词根 contra-（反对）+ vers（转）"
     },
     {
       "word": "conventional",
       "pos": "adj.",
       "meaning": "传统的",
-      "example": "They questioned conventional methods."
+      "example": "They questioned conventional methods.",
+      "root": "convention（惯例、集会，con- + ven 来）+ -al"
     },
     {
       "word": "conviction",
       "pos": "n.",
       "meaning": "坚定信念",
-      "example": "She spoke with conviction."
+      "example": "She spoke with conviction.",
+      "root": "convict（使确信、定罪，con- + vict 征服）+ -ion"
     },
     {
       "word": "cope",
       "pos": "v.",
       "meaning": "应对",
-      "example": "He learnt to cope with pressure."
+      "example": "He learnt to cope with pressure.",
+      "root": "整体词干 cope（应对）；可记 coping，不宜硬拆"
     },
     {
       "word": "cordial",
       "pos": "adj.",
       "meaning": "热诚友好的",
-      "example": "Their conversation was cordial."
+      "example": "Their conversation was cordial.",
+      "root": "cord（心，见 cardiac 同类词源）+ -ial（形容词）；热诚的"
     },
     {
       "word": "corroborate",
       "pos": "v.",
       "meaning": "证实",
-      "example": "The witness could corroborate her account."
+      "example": "The witness could corroborate her account.",
+      "root": "cor-（共同，con- 的变体）+ robor（力量）+ -ate（使）；证实"
     },
     {
       "word": "credible",
       "pos": "adj.",
       "meaning": "可信的",
-      "example": "Use credible sources in your essay."
+      "example": "Use credible sources in your essay.",
+      "root": "cred（相信，见 credit）+ -ible（可以……的）；可信"
     },
     {
       "word": "crucial",
       "pos": "adj.",
       "meaning": "至关重要的",
-      "example": "Timing is crucial."
+      "example": "Timing is crucial.",
+      "root": "cruc（十字、交叉，见 cross 相关词源）+ -ial；关键的"
     },
     {
       "word": "culminate",
       "pos": "v.",
       "meaning": "达到高潮",
-      "example": "The celebrations culminate in a concert."
+      "example": "The celebrations culminate in a concert.",
+      "root": "culmin（顶点，来自拉丁 culmen）+ -ate；达到顶峰"
     },
     {
       "word": "cumbersome",
       "pos": "adj.",
       "meaning": "笨重繁琐的",
-      "example": "The procedure was unnecessarily cumbersome."
+      "example": "The procedure was unnecessarily cumbersome.",
+      "root": "cumber（妨碍、负担）+ -some（具有……倾向）"
     },
     {
       "word": "cynical",
       "pos": "adj.",
       "meaning": "愤世嫉俗的",
-      "example": "She was cynical about their promises."
+      "example": "She was cynical about their promises.",
+      "root": "cynic（犬儒、愤世嫉俗者，源自希腊语表示狗的词）+ -al"
     },
     {
       "word": "decipher",
       "pos": "v.",
       "meaning": "解读",
-      "example": "She struggled to decipher the message."
+      "example": "She struggled to decipher the message.",
+      "root": "de-（解除）+ cipher（密码）；破译"
     },
     {
       "word": "deceptive",
       "pos": "adj.",
       "meaning": "具有欺骗性的",
-      "example": "Appearances can be deceptive."
+      "example": "Appearances can be deceptive.",
+      "root": "deceive（欺骗）对应 decept- + -ive（形容词）"
     },
     {
       "word": "decisive",
       "pos": "adj.",
       "meaning": "果断的",
-      "example": "Her decisive action prevented further confusion."
+      "example": "Her decisive action prevented further confusion.",
+      "root": "decide（决定）对应 decis-（切断、决定）+ -ive"
     },
     {
       "word": "decline",
       "pos": "v.",
       "meaning": "下降；拒绝",
-      "example": "Attendance began to decline."
+      "example": "Attendance began to decline.",
+      "root": "de-（向下、离开）+ clin（倾斜，见 incline）；下降、拒绝"
     },
     {
       "word": "deduce",
       "pos": "v.",
       "meaning": "推断",
-      "example": "We can deduce his intentions from his actions."
+      "example": "We can deduce his intentions from his actions.",
+      "root": "de-（从……）+ duc（引导，见 conduct）；推导"
     },
     {
       "word": "deficient",
       "pos": "adj.",
       "meaning": "不足的",
-      "example": "The report was deficient in evidence."
+      "example": "The report was deficient in evidence.",
+      "root": "de-（缺离）+ fici（做，来自拉丁 facere）+ -ent；不足"
     },
     {
       "word": "degrade",
       "pos": "v.",
       "meaning": "降低品质",
-      "example": "Pollution can degrade water quality."
+      "example": "Pollution can degrade water quality.",
+      "root": "de-（向下）+ grade（等级）；降低"
     },
     {
       "word": "deliberate",
       "pos": "adj.",
       "meaning": "故意的；深思熟虑的",
-      "example": "It was a deliberate attempt to mislead us."
+      "example": "It was a deliberate attempt to mislead us.",
+      "root": "整体词干 deliber-（权衡，历史来自 libra 相关的称量概念）+ -ate；慎重考虑"
     },
     {
       "word": "delicate",
       "pos": "adj.",
       "meaning": "微妙的；脆弱的",
-      "example": "The situation required delicate handling."
+      "example": "The situation required delicate handling.",
+      "root": "整体词干 delicat-（精致、娇嫩）；可记 delicacy（精致、佳肴）"
     },
     {
       "word": "demeanour",
       "pos": "n.",
       "meaning": "举止神态",
-      "example": "Her calm demeanour reassured us."
+      "example": "Her calm demeanour reassured us.",
+      "root": "整体词干 demeanour（举止）；可记美式拼写 demeanor，勿把词义误作 demean（贬低）"
     },
     {
       "word": "denounce",
       "pos": "v.",
       "meaning": "公开谴责",
-      "example": "They denounced the unfair practice."
+      "example": "They denounced the unfair practice.",
+      "root": "de-（加强）+ nounce（宣布，见 announce）；公开谴责"
     },
     {
       "word": "depict",
       "pos": "v.",
       "meaning": "描绘",
-      "example": "The novel depicts life in a small town."
+      "example": "The novel depicts life in a small town.",
+      "root": "de-（加强）+ pict（画，见 picture）；描绘"
     },
     {
       "word": "deplete",
       "pos": "v.",
       "meaning": "耗尽",
-      "example": "Excessive consumption can deplete resources."
+      "example": "Excessive consumption can deplete resources.",
+      "root": "de-（去除）+ plet（充满，见 replenish）；耗尽"
     },
     {
       "word": "deplore",
       "pos": "v.",
       "meaning": "强烈反对",
-      "example": "Many residents deplore the destruction of forests."
+      "example": "Many residents deplore the destruction of forests.",
+      "root": "de-（加强）+ plor（哭泣、哀叹）；痛惜"
     },
     {
       "word": "deprive",
       "pos": "v.",
       "meaning": "剥夺",
-      "example": "Poverty can deprive children of opportunities."
+      "example": "Poverty can deprive children of opportunities.",
+      "root": "de-（剥离）+ priv（个人的、剥夺，见 private 同源）；剥夺"
     },
     {
       "word": "derive",
       "pos": "v.",
       "meaning": "获得；源自",
-      "example": "Many benefits derive from regular practice."
+      "example": "Many benefits derive from regular practice.",
+      "root": "de-（从……）+ riv（溪流，见 river 相关词源）；引出、源自"
     },
     {
       "word": "desolate",
       "pos": "adj.",
       "meaning": "荒凉的；孤寂的",
-      "example": "The abandoned village looked desolate."
+      "example": "The abandoned village looked desolate.",
+      "root": "de-（加强）+ sol（独自，见 solitary）+ -ate；荒凉"
     },
     {
       "word": "despair",
       "pos": "n.",
       "meaning": "绝望",
-      "example": "Her initial excitement turned to despair."
+      "example": "Her initial excitement turned to despair.",
+      "root": "des-（否定、失去）+ 古法语表示希望的词；绝望，整体记忆"
     },
     {
       "word": "despise",
       "pos": "v.",
       "meaning": "鄙视",
-      "example": "He despised dishonesty."
+      "example": "He despised dishonesty.",
+      "root": "de-（向下）+ spis（看，见 inspect 的 spect 同源）；鄙视"
     },
     {
       "word": "deter",
       "pos": "v.",
       "meaning": "阻止；威慑",
-      "example": "Strict rules may deter dishonest behaviour."
+      "example": "Strict rules may deter dishonest behaviour.",
+      "root": "de-（离开）+ ter（使害怕，见 terror）；阻止"
     },
     {
       "word": "devastated",
       "pos": "adj.",
       "meaning": "极度悲痛的",
-      "example": "She was devastated by the news."
+      "example": "She was devastated by the news.",
+      "root": "devastate（摧毁：de- 加强 + vast 荒芜）+ -ed"
     },
     {
       "word": "deviate",
       "pos": "v.",
       "meaning": "偏离",
-      "example": "Do not deviate from the agreed plan."
+      "example": "Do not deviate from the agreed plan.",
+      "root": "de-（偏离）+ via（道路）+ -ate；偏离"
     },
     {
       "word": "devise",
       "pos": "v.",
       "meaning": "设计；想出",
-      "example": "They devised an innovative solution."
+      "example": "They devised an innovative solution.",
+      "root": "整体词干 devise（设计、想出），与 device 历史同源"
     },
     {
       "word": "diffident",
       "pos": "adj.",
       "meaning": "缺乏自信的",
-      "example": "He was too diffident to voice his opinion."
+      "example": "He was too diffident to voice his opinion.",
+      "root": "dif-（dis- 的变体，缺乏）+ fid（信任）+ -ent；缺乏自信"
     },
     {
       "word": "dilemma",
       "pos": "n.",
       "meaning": "两难困境",
-      "example": "She faced an ethical dilemma."
+      "example": "She faced an ethical dilemma.",
+      "root": "di-（二）+ lemma（命题、假定）；两难"
     },
     {
       "word": "diligent",
       "pos": "adj.",
       "meaning": "勤奋的",
-      "example": "His diligent efforts paid off."
+      "example": "His diligent efforts paid off.",
+      "root": "整体词干 diligent（勤勉的，与 diligence 同源）；历史与拉丁 diligere（重视）有关"
     },
     {
       "word": "diminish",
       "pos": "v.",
       "meaning": "减少；削弱",
-      "example": "The excitement gradually diminished."
+      "example": "The excitement gradually diminished.",
+      "root": "整体词干 diminish（减少），与 diminutive（微小的）有历史联系；记 diminishing，不强行拆分。"
     },
     {
       "word": "dire",
       "pos": "adj.",
       "meaning": "极其严重的",
-      "example": "The community faced dire circumstances."
+      "example": "The community faced dire circumstances.",
+      "root": "整体词干 dire（严重、可怕）；不宜强拆"
     },
     {
       "word": "disarray",
       "pos": "n.",
       "meaning": "混乱",
-      "example": "The sudden announcement threw the team into disarray."
+      "example": "The sudden announcement threw the team into disarray.",
+      "root": "dis-（失去、打乱）+ array（排列）；混乱"
     },
     {
       "word": "disbelief",
       "pos": "n.",
       "meaning": "难以置信",
-      "example": "She stared at the results in disbelief."
+      "example": "She stared at the results in disbelief.",
+      "root": "dis-（否定）+ belief（相信）；不信"
     },
     {
       "word": "discard",
       "pos": "v.",
       "meaning": "丢弃",
-      "example": "We should discard outdated assumptions."
+      "example": "We should discard outdated assumptions.",
+      "root": "dis-（去掉）+ card（牌）；丢弃，原与弃牌有关"
     },
     {
       "word": "disclose",
       "pos": "v.",
       "meaning": "披露",
-      "example": "He refused to disclose the details."
+      "example": "He refused to disclose the details.",
+      "root": "dis-（解除）+ close（关闭）；揭露"
     },
     {
       "word": "disconcerted",
       "pos": "adj.",
       "meaning": "不安困惑的",
-      "example": "She looked disconcerted by the question."
+      "example": "She looked disconcerted by the question.",
+      "root": "disconcert（使不安：dis- + concert 协调）+ -ed"
     },
     {
       "word": "discreet",
       "pos": "adj.",
       "meaning": "谨慎的",
-      "example": "He made a discreet enquiry."
+      "example": "He made a discreet enquiry.",
+      "root": "整体词干 discreet（谨慎），历史源自 discernere（区分）；与 discrete 同源但含义不同"
     },
     {
       "word": "discrepancy",
       "pos": "n.",
       "meaning": "差异；不一致",
-      "example": "There was a discrepancy between the accounts."
+      "example": "There was a discrepancy between the accounts.",
+      "root": "dis-（不一致）+ crep（发声，历史来自拉丁 crepare）+ -ancy；差异"
     },
     {
       "word": "disdain",
       "pos": "n.",
       "meaning": "鄙视",
-      "example": "She regarded the suggestion with disdain."
+      "example": "She regarded the suggestion with disdain.",
+      "root": "整体词干 disdain（蔑视）；历史与表示不值得的词有关，不宜强拆"
     },
     {
       "word": "disgruntled",
       "pos": "adj.",
       "meaning": "不满的",
-      "example": "Disgruntled customers demanded an explanation."
+      "example": "Disgruntled customers demanded an explanation.",
+      "root": "disgruntle（使不满）+ -ed；grunt（嘟囔）是可记忆部分"
     },
     {
       "word": "disillusioned",
       "pos": "adj.",
       "meaning": "幻想破灭的",
-      "example": "He became disillusioned with the project."
+      "example": "He became disillusioned with the project.",
+      "root": "dis-（去除）+ illusion（幻想）+ -ed；幻想破灭的"
     },
     {
       "word": "dismal",
       "pos": "adj.",
       "meaning": "令人沮丧的",
-      "example": "The team delivered a dismal performance."
+      "example": "The team delivered a dismal performance.",
+      "root": "整体词干 dismal（阴郁）；历史来源复杂，不按 dis- 拆"
     },
     {
       "word": "dismay",
       "pos": "n.",
       "meaning": "惊愕；沮丧",
-      "example": "To her dismay, the event was cancelled."
+      "example": "To her dismay, the event was cancelled.",
+      "root": "整体词干 dismay（惊慌、沮丧）；可记 dismayed"
     },
     {
       "word": "disparage",
       "pos": "v.",
       "meaning": "贬低",
-      "example": "Do not disparage other people's efforts."
+      "example": "Do not disparage other people's efforts.",
+      "root": "dis-（降低）+ par（同等，历史与 peer 同源）+ -age；贬低"
     },
     {
       "word": "disparity",
       "pos": "n.",
       "meaning": "悬殊差距",
-      "example": "The report highlights income disparity."
+      "example": "The report highlights income disparity.",
+      "root": "dis-（不等）+ parity（平等，par 同等 + -ity）；差距"
     },
     {
       "word": "dispel",
       "pos": "v.",
       "meaning": "消除",
-      "example": "The explanation helped dispel their fears."
+      "example": "The explanation helped dispel their fears.",
+      "root": "dis-（分散）+ pel（推，见 expel）；驱散"
     },
     {
       "word": "disposition",
       "pos": "n.",
       "meaning": "性情",
-      "example": "She had a cheerful disposition."
+      "example": "She had a cheerful disposition.",
+      "root": "dis-（分开）+ pos（放置，来自 dispose）+ -ition；倾向、性情"
     },
     {
       "word": "disregard",
       "pos": "v.",
       "meaning": "忽视",
-      "example": "He chose to disregard the warning."
+      "example": "He chose to disregard the warning.",
+      "root": "dis-（否定）+ regard（重视）；忽视"
     },
     {
       "word": "disrupt",
       "pos": "v.",
       "meaning": "扰乱",
-      "example": "The storm disrupted public transport."
+      "example": "The storm disrupted public transport.",
+      "root": "dis-（分开）+ rupt（破裂，见 rupture）；扰乱"
     },
     {
       "word": "disseminate",
       "pos": "v.",
       "meaning": "传播",
-      "example": "Schools disseminate important information."
+      "example": "Schools disseminate important information.",
+      "root": "dis-（分散）+ semin（种子）+ -ate；传播"
     },
     {
       "word": "dissent",
       "pos": "n.",
       "meaning": "异议",
-      "example": "The proposal met with considerable dissent."
+      "example": "The proposal met with considerable dissent.",
+      "root": "dis-（不同）+ sent（感觉、意见，见 consent）；异议"
     },
     {
       "word": "distinctive",
       "pos": "adj.",
       "meaning": "独特的",
-      "example": "The building has a distinctive design."
+      "example": "The building has a distinctive design.",
+      "root": "distinct（不同的，与 distinguish 同源）+ -ive；独特的"
     },
     {
       "word": "distort",
       "pos": "v.",
       "meaning": "歪曲",
-      "example": "Rumours can distort the truth."
+      "example": "Rumours can distort the truth.",
+      "root": "dis-（偏离）+ tort（扭曲，见 contort）；歪曲"
     },
     {
       "word": "divergent",
       "pos": "adj.",
       "meaning": "不同的；分歧的",
-      "example": "They expressed divergent views."
+      "example": "They expressed divergent views.",
+      "root": "di-（分开，dis- 的变体）+ verg（转向、趋向）+ -ent"
     },
     {
       "word": "docile",
       "pos": "adj.",
       "meaning": "温顺的",
-      "example": "The animal appeared unusually docile."
+      "example": "The animal appeared unusually docile.",
+      "root": "doc（教，见 doctrine）+ -ile（能够……的）；温顺、易教"
     },
     {
       "word": "dubious",
       "pos": "adj.",
       "meaning": "可疑的；怀疑的",
-      "example": "He was dubious about the claim."
+      "example": "He was dubious about the claim.",
+      "root": "dubi-（怀疑，见 doubt 同源）+ -ous；可疑"
     },
     {
       "word": "dwindle",
       "pos": "v.",
       "meaning": "逐渐减少",
-      "example": "Their supplies began to dwindle."
+      "example": "Their supplies began to dwindle.",
+      "root": "整体词干 dwindle（逐渐减少）；不强行拆分"
     },
     {
       "word": "earnest",
       "pos": "adj.",
       "meaning": "诚挚认真的",
-      "example": "She made an earnest appeal."
+      "example": "She made an earnest appeal.",
+      "root": "整体词干 earnest（认真、诚恳）；可记 earnestly"
     },
     {
       "word": "eccentric",
       "pos": "adj.",
       "meaning": "古怪的",
-      "example": "The eccentric inventor fascinated the children."
+      "example": "The eccentric inventor fascinated the children.",
+      "root": "ec-（在外）+ centr（中心）+ -ic；偏离中心、古怪"
     },
     {
       "word": "eclipse",
       "pos": "v.",
       "meaning": "使相形见绌",
-      "example": "Her achievement eclipsed his earlier success."
+      "example": "Her achievement eclipsed his earlier success.",
+      "root": "整体词干 eclipse（遮蔽、日月食），来自希腊语表示离开、消失的词；ec- 为向外，不强行拆分余部。"
     },
     {
       "word": "ecstatic",
       "pos": "adj.",
       "meaning": "欣喜若狂的",
-      "example": "They were ecstatic about the victory."
+      "example": "They were ecstatic about the victory.",
+      "root": "ec-（向外）+ stat（站立，见 static）+ -ic；欣喜若狂"
     },
     {
       "word": "elaborate",
       "pos": "v.",
       "meaning": "详细阐述",
-      "example": "Could you elaborate on your argument?"
+      "example": "Could you elaborate on your argument?",
+      "root": "e-（向外、充分）+ labor（工作）+ -ate；详尽阐述"
     },
     {
       "word": "elated",
       "pos": "adj.",
       "meaning": "兴高采烈的",
-      "example": "She was elated by the news."
+      "example": "She was elated by the news.",
+      "root": "elate（使欢欣，源自拉丁 elatus，举高）+ -ed；兴高采烈"
     },
     {
       "word": "elicit",
@@ -1941,7 +2065,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "A shared calendar can facilitate planning for group projects.",
-        "The new ramp will facilitate access for wheelchair users."
+        "The new ramp will facilitate access for wheelchair users.",
+        "Labels facilitate the sorting of recyclable materials.",
+        "The translator helped facilitate communication between the groups.",
+        "A clear map can facilitate an unfamiliar journey.",
+        "The teacher used diagrams to facilitate understanding."
       ]
     },
     {
@@ -2214,7 +2342,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "The class enjoyed an impromptu performance during assembly.",
-        "An impromptu discussion developed after the documentary ended."
+        "An impromptu discussion developed after the documentary ended.",
+        "An impromptu picnic followed the cancellation of the match.",
+        "The guests enjoyed an impromptu piano recital.",
+        "We organised an impromptu quiz while waiting for the bus.",
+        "An impromptu interview caught the reporter by surprise."
       ]
     },
     {
@@ -2253,7 +2385,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "The club introduced inclusive rules so everyone could participate.",
-        "Teachers worked together to create an inclusive classroom."
+        "Teachers worked together to create an inclusive classroom.",
+        "The inclusive festival offered activities for visitors of all abilities.",
+        "The team selected an inclusive design for the public garden.",
+        "The meeting encouraged an inclusive approach to decision making.",
+        "An inclusive reading list introduces students to varied perspectives."
       ]
     },
     {
@@ -2773,7 +2909,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "People may perceive the same event in different ways.",
-        "Children sometimes perceive unfamiliar sounds as threatening."
+        "Children sometimes perceive unfamiliar sounds as threatening.",
+        "Listeners may perceive a change in the speaker's tone.",
+        "We perceive colours differently under artificial light.",
+        "The audience perceived his gesture as a sign of encouragement.",
+        "Some people perceive quiet surroundings as more relaxing."
       ]
     },
     {
@@ -2788,7 +2928,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "They postponed the journey because the road looked perilous.",
-        "The rescue team encountered perilous conditions on the hillside."
+        "The rescue team encountered perilous conditions on the hillside.",
+        "The documentary described a perilous voyage through rough seas.",
+        "The storm made the coastal route perilous.",
+        "The hikers turned back rather than continue along the perilous ridge.",
+        "Flooding had rendered the old bridge perilous."
       ]
     },
     {
@@ -3397,7 +3541,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "Cycling is a viable option for many short journeys.",
-        "The group struggled to develop a viable solution."
+        "The group struggled to develop a viable solution.",
+        "The engineers investigated whether the proposal was viable.",
+        "Solar energy proved a viable choice for the remote building.",
+        "The students questioned whether their ambitious plan was financially viable.",
+        "The committee rejected a design that was no longer viable."
       ]
     },
     {
@@ -3460,7 +3608,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "The exchange programme was a formative experience for the pupils.",
-        "Her formative experiences encouraged her curiosity about science."
+        "Her formative experiences encouraged her curiosity about science.",
+        "Her first school production was a formative experience.",
+        "A supportive mentor can have a formative influence on a young artist.",
+        "The internship provided formative lessons about teamwork.",
+        "His formative years were spent near the coast."
       ]
     },
     {
@@ -3475,7 +3627,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "The closure of the market threatened the vendors' livelihood.",
-        "Many artisans depend on tourism for their livelihood."
+        "Many artisans depend on tourism for their livelihood.",
+        "The decline in fish stocks affected the fishermen's livelihood.",
+        "A reliable harvest is essential to the farmer's livelihood.",
+        "The new market gave local craftspeople a sustainable livelihood.",
+        "Her livelihood depends on teaching music lessons."
       ]
     },
     {
@@ -3490,7 +3646,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "The young chef inherited several culinary techniques from her grandmother.",
-        "Visitors explored the island's rich culinary heritage."
+        "Visitors explored the island's rich culinary heritage.",
+        "The exhibition explored the culinary history of the island.",
+        "The school organised a culinary competition for its students.",
+        "Local herbs are important in many culinary traditions.",
+        "The cookbook introduces readers to regional culinary practices."
       ]
     },
     {
@@ -3505,7 +3665,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "The exhibition showcases a diverse range of artistic styles.",
-        "The coastal reserve supports diverse plant species."
+        "The coastal reserve supports diverse plant species.",
+        "The debate brought together diverse opinions on transport.",
+        "The habitat contains a diverse variety of insects.",
+        "The museum invites diverse artists to exhibit their work.",
+        "A diverse selection of books encourages exploration."
       ]
     },
     {
@@ -3520,7 +3684,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "Open communication is integral to a successful partnership.",
-        "Transport is an integral feature of modern urban life."
+        "Transport is an integral feature of modern urban life.",
+        "The sensors are an integral component of the monitoring system.",
+        "Patient feedback is integral to improving the service.",
+        "Accurate measurements are integral to scientific research.",
+        "The courtyard is integral to the building's design."
       ]
     },
     {
@@ -3535,7 +3703,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "The old buildings reflect the neighbourhood's heritage.",
-        "Young musicians are learning to preserve their musical heritage."
+        "Young musicians are learning to preserve their musical heritage.",
+        "The festival introduced children to their maritime heritage.",
+        "The archive records the heritage of the city's communities.",
+        "The guide explained why the temple was important to local heritage.",
+        "Traditional weaving forms part of the region's intangible heritage."
       ]
     },
     {
@@ -3550,7 +3722,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "The community centre provides recreational activities for teenagers.",
-        "Residents requested more recreational spaces near their homes."
+        "Residents requested more recreational spaces near their homes.",
+        "The lake is used for recreational boating.",
+        "The city plans to convert the unused land into a recreational area.",
+        "The club offers recreational chess sessions at weekends.",
+        "A recreational cycling route connects several neighbourhood parks."
       ]
     },
     {
@@ -3565,7 +3741,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "An aspiring journalist interviewed the festival organisers.",
-        "Several aspiring architects entered the design competition."
+        "Several aspiring architects entered the design competition.",
+        "The aspiring scientist presented a poster at the fair.",
+        "An aspiring chef volunteered at a community kitchen.",
+        "The workshop introduced aspiring filmmakers to editing.",
+        "An aspiring musician performed at the school concert."
       ]
     },
     {
@@ -3580,7 +3760,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "The renovation preserved the building's distinctive aesthetic.",
-        "The artist valued both practical function and aesthetic beauty."
+        "The artist valued both practical function and aesthetic beauty.",
+        "The building's aesthetic was inspired by traditional architecture.",
+        "The designers considered the aesthetic impact of the colour scheme.",
+        "The museum displays objects of both historical and aesthetic value.",
+        "The new website uses a minimalist aesthetic."
       ]
     },
     {
@@ -3595,7 +3779,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "The school sought the expertise of an experienced technician.",
-        "Her expertise in languages helped the visitors communicate."
+        "Her expertise in languages helped the visitors communicate.",
+        "The restoration project required expertise in conservation.",
+        "Her expertise in mathematics made the explanation unusually clear.",
+        "The team combined technical expertise with creative thinking.",
+        "The museum consulted an expert with expertise in ancient textiles."
       ]
     },
     {
@@ -3610,7 +3798,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "The new appliances reduced household electricity consumption.",
-        "The study examined changes in plastic consumption over time."
+        "The study examined changes in plastic consumption over time.",
+        "The chart compares electricity consumption across several buildings.",
+        "The survey measured weekly fruit consumption in the community.",
+        "The improved insulation lowered energy consumption.",
+        "The report examined the impact of rising household consumption."
       ]
     },
     {
@@ -3625,7 +3817,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "The library's proximity to the school makes it popular.",
-        "The campsite was chosen for its proximity to fresh water."
+        "The campsite was chosen for its proximity to fresh water.",
+        "The location was selected because of its proximity to public transport.",
+        "The plot benefits from its proximity to the river.",
+        "The nests were found in close proximity to one another.",
+        "The proximity of two buildings affected the amount of daylight."
       ]
     },
     {
@@ -3640,7 +3836,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "The lizard relies on camouflage to blend into the leaves.",
-        "The bird's feathers serve as natural camouflage among branches."
+        "The bird's feathers serve as natural camouflage among branches.",
+        "The striped pattern provides camouflage in tall grass.",
+        "The moth's natural camouflage makes it hard to spot.",
+        "The frog's colouring acts as camouflage against moss.",
+        "The class examined how animal camouflage varies with the season."
       ]
     },
     {
@@ -3655,7 +3855,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "The travellers stopped at a village to obtain sustenance.",
-        "The forest provides sustenance for many animal species."
+        "The forest provides sustenance for many animal species.",
+        "Grains provide sustenance for communities in many regions.",
+        "The garden offers sustenance to pollinating insects.",
+        "The island's inhabitants once relied on fruit for sustenance.",
+        "The orchard provides sustenance for birds throughout the summer."
       ]
     },
     {
@@ -3670,7 +3874,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "The cosmopolitan neighbourhood attracted residents from many countries.",
-        "Her cosmopolitan upbringing introduced her to various traditions."
+        "Her cosmopolitan upbringing introduced her to various traditions.",
+        "The cosmopolitan district is home to restaurants from many cultures.",
+        "The university attracts a cosmopolitan student population.",
+        "The city's cosmopolitan character is reflected in its architecture.",
+        "The cosmopolitan conference welcomed visitors from across the globe."
       ]
     },
     {
@@ -3685,7 +3893,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "The students tested how quickly biodegradable materials broke down.",
-        "The café switched to biodegradable takeaway containers."
+        "The café switched to biodegradable takeaway containers.",
+        "The supplier introduced biodegradable packing material.",
+        "The class compared biodegradable paper products with conventional plastics.",
+        "The company developed biodegradable plant pots.",
+        "The council encouraged the use of biodegradable garden bags."
       ]
     },
     {
@@ -3700,7 +3912,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "A spontaneous celebration began when the results were announced.",
-        "The spontaneous conversation helped the newcomers feel welcome."
+        "The spontaneous conversation helped the newcomers feel welcome.",
+        "A spontaneous laugh interrupted the silence.",
+        "The group made a spontaneous decision to visit the exhibition.",
+        "Her spontaneous suggestion led to an interesting project.",
+        "The audience gave a spontaneous cheer when the performance ended."
       ]
     },
     {
@@ -3716,7 +3932,11 @@
       "root": "auto-（自己）+ nom（规则）",
       "testExamples": [
         "The autonomous vehicle followed its programmed route.",
-        "The research group was given an autonomous role in the project."
+        "The research group was given an autonomous role in the project.",
+        "The autonomous research station collects data without daily supervision.",
+        "The territory operates as an autonomous administrative region.",
+        "The autonomous machine was designed to monitor soil conditions.",
+        "An autonomous system manages the temperature inside the greenhouse."
       ]
     },
     {
@@ -3731,7 +3951,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "The captain's encouraging words lifted the players' morale.",
-        "Frequent disagreements damaged morale within the committee."
+        "Frequent disagreements damaged morale within the committee.",
+        "The unexpected success raised morale among the volunteers.",
+        "The team's morale improved after the coach praised their progress.",
+        "The long delay reduced morale among the organisers.",
+        "Regular feedback helped maintain morale during the project."
       ]
     },
     {
@@ -3746,7 +3970,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "The large bird looked ungainly as it walked across the field.",
-        "His ungainly attempt to balance amused the audience."
+        "His ungainly attempt to balance amused the audience.",
+        "The furniture looked ungainly in the narrow hallway.",
+        "The young giraffe made an ungainly turn.",
+        "The sculpture had an ungainly shape despite its bright colours.",
+        "His ungainly stride gradually became more coordinated."
       ]
     },
     {
@@ -3761,7 +3989,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "Double-checking the figures may eliminate several mistakes.",
-        "The campaign aims to eliminate unnecessary packaging."
+        "The campaign aims to eliminate unnecessary packaging.",
+        "The organisers revised the schedule to eliminate unnecessary delays.",
+        "A better filing method can eliminate duplicate records.",
+        "The revised design helped eliminate distracting elements.",
+        "The students checked their calculations to eliminate rounding errors."
       ]
     },
     {
@@ -3776,7 +4008,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "The organiser verified the instructor's credentials before hiring her.",
-        "Candidates were asked to explain their professional credentials."
+        "Candidates were asked to explain their professional credentials.",
+        "The journalist verified the guest's credentials before the interview.",
+        "The committee examined the expert's academic credentials.",
+        "The candidate described her credentials during the meeting.",
+        "The institution published the instructor's credentials for prospective students."
       ]
     },
     {
@@ -3791,7 +4027,11 @@
       "ant": "暂无合适的直接反义词或待补充",
       "testExamples": [
         "The researchers studied educational inequality in rural communities.",
-        "Public transport improvements can help address social inequality."
+        "Public transport improvements can help address social inequality.",
+        "The exhibition examined inequality in access to public spaces.",
+        "The researcher discussed regional inequality in internet access.",
+        "The programme sought to reduce inequality in access to libraries.",
+        "The report highlights how inequality can affect educational opportunities."
       ]
     },
     {
@@ -19137,6 +19377,106 @@
         "The relentless demands of the project required careful planning.",
         "Her relentless pursuit of knowledge inspired her classmates."
       ]
+    },
+    {
+      "word": "aqueous",
+      "pos": "adj.",
+      "meaning": "水溶液的；含水的（化学中 aqueous solution 指水溶液）",
+      "example": "The notation (aq) indicates an aqueous solution.",
+      "family": "aqueous (adj.), aqu- (词根), aqueous solution (短语)",
+      "syn": "water-based (近义描述)",
+      "ant": "non-aqueous（非水的）",
+      "root": "aqu-（水，来自拉丁 aqua）+ -eous（具有……性质的）",
+      "test": "An aqueous solution contains water as its solvent.",
+      "testExamples": [
+        "The chemical equation identifies this substance as aqueous.",
+        "The textbook distinguishes aqueous solutions from pure liquids.",
+        "The label describes the mixture as aqueous.",
+        "The diagram uses different colours for solid and aqueous substances.",
+        "The researcher examined the properties of an aqueous sample.",
+        "Aqueous mixtures may contain dissolved ions."
+      ],
+      "source": "化学｜Sec 3｜在本次8套真实学校期末化学卷公开OCR题干中至少 8/8 套有此词或常规复数形式（已核实命中下限，不代表完整卷或全新加坡频率；排除仅答案命中）。原题来源：St. Gabriel’s Secondary School 2022 Sec 3 Express 化学 EOY Papers 1/2 https://www.scribd.com/document/978404941/SGSS-Chem-3E-2022-Paper；Sembawang Secondary School 2023 Sec 3 Express 综合化学 EOY Papers 1/3 https://www.scribd.com/document/1072804829/Sembawang-Secondary-Combined-Chemistry-EOY-2023；Orchid Park Secondary School 2023 Sec 3 Express 综合化学 EOY Papers 1/3 https://www.scribd.com/document/1072804835/Orchid-Park-Secondary-Combined-Chemistry-EOY-2023；Admiralty Secondary School 2023 Sec 3 Express 化学 EOY Paper 1 https://www.scribd.com/document/783444754/3e-Pchem-Eoy-2023-p1；Montfort Secondary School 2023 Sec 3 G3 综合化学 EOY https://www.scribd.com/document/1072808380/Montfort-Secondary-Combined-Chemistry-EOY-2023；New Town Secondary School 2023 Sec 3 Express 综合化学 EOY https://www.scribd.com/document/1072804824/New-Town-Secondary-Combined-Chemistry-EOY-2023；Deyi Secondary School 2021 Sec 3 Express 综合化学 EOY https://www.scribd.com/document/771794858/Deyi-Secondary-Sec-3-Science-Chemistry-EOY-2021；Springfield Secondary School 2021 Sec 3 Express 综合化学 EOY https://www.scribd.com/document/917325352/2021-Sec-3-Science-Chemistry-EOY-Springfield-Secondary-With-Answer"
+    },
+    {
+      "word": "covalent",
+      "pos": "adj.",
+      "meaning": "共价的；指原子通过共享电子形成化学键",
+      "example": "A covalent bond involves a shared pair of electrons.",
+      "family": "covalence (n. 共价性), covalently (adv. 共价地), covalent bond (共价键)",
+      "syn": "electron-sharing (描述性近义)",
+      "ant": "ionic（离子键的，区别概念，非严格反义）",
+      "root": "co-（共同）+ valent（成键能力、价；来自 valere 强健、有效）",
+      "test": "Water molecules contain covalent bonds.",
+      "testExamples": [
+        "The diagram represents a covalent molecule.",
+        "A covalent compound can have a simple molecular structure.",
+        "Carbon atoms form covalent bonds in diamond.",
+        "The lesson compares covalent and ionic bonding.",
+        "A covalent bond can be represented using electron dots.",
+        "Students classified the compound as covalent."
+      ],
+      "source": "化学｜Sec 3｜在本次8套真实学校期末化学卷公开OCR题干中至少 7/8 套有此词或常规复数形式（已核实命中下限，不代表完整卷或全新加坡频率；排除仅答案命中）。原题来源：St. Gabriel’s Secondary School 2022 Sec 3 Express 化学 EOY Papers 1/2 https://www.scribd.com/document/978404941/SGSS-Chem-3E-2022-Paper；Sembawang Secondary School 2023 Sec 3 Express 综合化学 EOY Papers 1/3 https://www.scribd.com/document/1072804829/Sembawang-Secondary-Combined-Chemistry-EOY-2023；Orchid Park Secondary School 2023 Sec 3 Express 综合化学 EOY Papers 1/3 https://www.scribd.com/document/1072804835/Orchid-Park-Secondary-Combined-Chemistry-EOY-2023；Admiralty Secondary School 2023 Sec 3 Express 化学 EOY Paper 1 https://www.scribd.com/document/783444754/3e-Pchem-Eoy-2023-p1；Montfort Secondary School 2023 Sec 3 G3 综合化学 EOY https://www.scribd.com/document/1072808380/Montfort-Secondary-Combined-Chemistry-EOY-2023；New Town Secondary School 2023 Sec 3 Express 综合化学 EOY https://www.scribd.com/document/1072804824/New-Town-Secondary-Combined-Chemistry-EOY-2023；Springfield Secondary School 2021 Sec 3 Express 综合化学 EOY https://www.scribd.com/document/917325352/2021-Sec-3-Science-Chemistry-EOY-Springfield-Secondary-With-Answer"
+    },
+    {
+      "word": "isotope",
+      "pos": "n.",
+      "meaning": "同位素；同一元素中质子数相同、中子数不同的原子种类",
+      "example": "Different isotopes of an element have different mass numbers.",
+      "family": "isotopes (n.复数), isotopic (adj.同位素的)",
+      "syn": "nuclide of the same element (描述，非完全同义)",
+      "ant": "无直接反义词",
+      "root": "iso-（相同）+ -tope（位置，源自希腊语 topos）；指占周期表相同位置",
+      "test": "An isotope can be identified by its proton and neutron numbers.",
+      "testExamples": [
+        "The scientists compared the masses of two isotopes.",
+        "Each isotope of carbon has six protons.",
+        "The graph displays the abundance of each isotope.",
+        "The student identified which isotope had extra neutrons.",
+        "An isotope may have a different mass without being a different element.",
+        "The diagram compares the nuclei of several isotopes."
+      ],
+      "source": "化学｜Sec 3｜在本次8套真实学校期末化学卷公开OCR题干中至少 7/8 套有此词或常规复数形式（已核实命中下限，不代表完整卷或全新加坡频率；排除仅答案命中）。原题来源：St. Gabriel’s Secondary School 2022 Sec 3 Express 化学 EOY Papers 1/2 https://www.scribd.com/document/978404941/SGSS-Chem-3E-2022-Paper；Sembawang Secondary School 2023 Sec 3 Express 综合化学 EOY Papers 1/3 https://www.scribd.com/document/1072804829/Sembawang-Secondary-Combined-Chemistry-EOY-2023；Orchid Park Secondary School 2023 Sec 3 Express 综合化学 EOY Papers 1/3 https://www.scribd.com/document/1072804835/Orchid-Park-Secondary-Combined-Chemistry-EOY-2023；Montfort Secondary School 2023 Sec 3 G3 综合化学 EOY https://www.scribd.com/document/1072808380/Montfort-Secondary-Combined-Chemistry-EOY-2023；New Town Secondary School 2023 Sec 3 Express 综合化学 EOY https://www.scribd.com/document/1072804824/New-Town-Secondary-Combined-Chemistry-EOY-2023；Deyi Secondary School 2021 Sec 3 Express 综合化学 EOY https://www.scribd.com/document/771794858/Deyi-Secondary-Sec-3-Science-Chemistry-EOY-2021；Springfield Secondary School 2021 Sec 3 Express 综合化学 EOY https://www.scribd.com/document/917325352/2021-Sec-3-Science-Chemistry-EOY-Springfield-Secondary-With-Answer"
+    },
+    {
+      "word": "precipitate",
+      "pos": "n. / v. / adj.",
+      "meaning": "沉淀物；使沉淀、析出；促使（事情突然发生）；仓促的（形容词义较正式）",
+      "example": "A precipitate is an insoluble solid formed from a solution.",
+      "family": "precipitation (n. 沉淀；降水), precipitated (v.过去式), precipitating (adj./v.)",
+      "syn": "deposit (沉积物，近义), trigger (促使义)",
+      "ant": "dissolve（溶解，化学语境对照）；prevent（阻止，促使义对照）",
+      "root": "pre-（向前，历史源自 prae）+ cipit（头，来自 caput）；原有头朝下落的含义，后引申沉淀和促发",
+      "test": "The observation table records the colour of the precipitate.",
+      "testExamples": [
+        "A precipitate may appear when an insoluble product forms.",
+        "The worksheet asks students to identify a precipitate from its appearance.",
+        "The cloudy suspension contains a fine precipitate.",
+        "The illustration shows the precipitate at the bottom of the vessel.",
+        "Poor communication may precipitate a disagreement.",
+        "The unexpected announcement could precipitate a change in plans."
+      ],
+      "source": "化学｜Sec 3｜在本次8套真实学校期末化学卷公开OCR题干中至少 7/8 套有此词或常规复数形式（已核实命中下限，不代表完整卷或全新加坡频率；排除仅答案命中）。原题来源：St. Gabriel’s Secondary School 2022 Sec 3 Express 化学 EOY Papers 1/2 https://www.scribd.com/document/978404941/SGSS-Chem-3E-2022-Paper；Sembawang Secondary School 2023 Sec 3 Express 综合化学 EOY Papers 1/3 https://www.scribd.com/document/1072804829/Sembawang-Secondary-Combined-Chemistry-EOY-2023；Admiralty Secondary School 2023 Sec 3 Express 化学 EOY Paper 1 https://www.scribd.com/document/783444754/3e-Pchem-Eoy-2023-p1；Montfort Secondary School 2023 Sec 3 G3 综合化学 EOY https://www.scribd.com/document/1072808380/Montfort-Secondary-Combined-Chemistry-EOY-2023；New Town Secondary School 2023 Sec 3 Express 综合化学 EOY https://www.scribd.com/document/1072804824/New-Town-Secondary-Combined-Chemistry-EOY-2023；Deyi Secondary School 2021 Sec 3 Express 综合化学 EOY https://www.scribd.com/document/771794858/Deyi-Secondary-Sec-3-Science-Chemistry-EOY-2021；Springfield Secondary School 2021 Sec 3 Express 综合化学 EOY https://www.scribd.com/document/917325352/2021-Sec-3-Science-Chemistry-EOY-Springfield-Secondary-With-Answer"
+    },
+    {
+      "word": "insoluble",
+      "pos": "adj.",
+      "meaning": "不溶的；无法解决的（引申义）",
+      "example": "Sand is insoluble in water.",
+      "family": "soluble (adj. 可溶的), solubility (n. 溶解度), insolubility (n. 不溶性)",
+      "syn": "undissolvable (不溶的), unsolvable (难解的，引申义)",
+      "ant": "soluble (可溶的), solvable (可解决的)",
+      "root": "in-（不）+ sol（松开、解除，见 solve）+ -uble（可……的，soluble 的历史形式）",
+      "test": "The diagram shows an insoluble solid suspended in a liquid.",
+      "testExamples": [
+        "The class identified which substances were insoluble.",
+        "The material was chosen because it was insoluble in water.",
+        "The chart distinguishes soluble compounds from insoluble compounds.",
+        "An insoluble residue remained after the separation.",
+        "The puzzle seemed insoluble until someone noticed a hidden pattern.",
+        "The seemingly insoluble problem required a new approach."
+      ],
+      "source": "化学｜Sec 3｜在本次8套真实学校期末化学卷公开OCR题干中至少 7/8 套有此词或常规复数形式（已核实命中下限，不代表完整卷或全新加坡频率；排除仅答案命中）。原题来源：St. Gabriel’s Secondary School 2022 Sec 3 Express 化学 EOY Papers 1/2 https://www.scribd.com/document/978404941/SGSS-Chem-3E-2022-Paper；Sembawang Secondary School 2023 Sec 3 Express 综合化学 EOY Papers 1/3 https://www.scribd.com/document/1072804829/Sembawang-Secondary-Combined-Chemistry-EOY-2023；Orchid Park Secondary School 2023 Sec 3 Express 综合化学 EOY Papers 1/3 https://www.scribd.com/document/1072804835/Orchid-Park-Secondary-Combined-Chemistry-EOY-2023；Montfort Secondary School 2023 Sec 3 G3 综合化学 EOY https://www.scribd.com/document/1072808380/Montfort-Secondary-Combined-Chemistry-EOY-2023；New Town Secondary School 2023 Sec 3 Express 综合化学 EOY https://www.scribd.com/document/1072804824/New-Town-Secondary-Combined-Chemistry-EOY-2023；Deyi Secondary School 2021 Sec 3 Express 综合化学 EOY https://www.scribd.com/document/771794858/Deyi-Secondary-Sec-3-Science-Chemistry-EOY-2021；Springfield Secondary School 2021 Sec 3 Express 综合化学 EOY https://www.scribd.com/document/917325352/2021-Sec-3-Science-Chemistry-EOY-Springfield-Secondary-With-Answer"
     }
   ]
 }
