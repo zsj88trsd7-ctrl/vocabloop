@@ -40,9 +40,10 @@ class MembershipTests(unittest.TestCase):
         return value
     def register(self,name="learner_one",invite="example_invite"):
         return self.request("/signup","POST",{"username":name,"password":"test-only-long-password","invite":self.invite(invite)})
-    def test_trial_membership_flow(self):
+    def test_invitation_access_flow(self):
         self.assertEqual(self.request("/learn")["status"],303)
         self.assertEqual(self.request("/vocab.json")["status"],401)
+        self.assertEqual(self.request("/admin")["status"],403)
         self.assertEqual(self.request("/index 4.html")["status"],401)
         self.assertEqual(self.request("/index.html")["status"],404)
         self.assertEqual(self.request("/signup","POST",{"username":"learner_one","password":"test-only-long-password","invite":"bad"})["status"],400)
@@ -51,10 +52,10 @@ class MembershipTests(unittest.TestCase):
         self.assertIn("HttpOnly",result["headers"]["Set-Cookie"])
         with server.db() as c:
             u=c.execute("SELECT * FROM users").fetchone()
-            self.assertEqual(u["trial_end"]-u["created"],30*server.DAY)
-            self.assertEqual(u["access_end"],0)
+            self.assertEqual(u["access_end"]-u["created"],30*server.DAY)
+            self.assertEqual(u["trial_end"],0)
             self.assertNotEqual(u["digest"],"test-only-long-password")
-        self.assertIn("免费试用中",self.request("/")["body"].decode())
+        self.assertIn("学习权限已开通",self.request("/")["body"].decode())
         app=self.request("/learn")
         self.assertEqual(app["status"],200)
         self.assertIn("正在同步",app["body"].decode())
@@ -77,17 +78,32 @@ class MembershipTests(unittest.TestCase):
         self.assertEqual(self.register("learner_two","invite_two")["status"],303)
         self.assertEqual(json.loads(self.request("/progress-export")["body"]),{})
         self.cookie=learner_cookie
-        with server.db() as c:c.execute("UPDATE users SET trial_end=? WHERE username=?",(server.now()-1,"learner_one"))
+        with server.db() as c:c.execute("UPDATE users SET access_end=? WHERE username=?",(server.now()-1,"learner_one"))
         self.assertIn("学习权限已到期",self.request("/")["body"].decode())
         self.assertEqual(self.request("/learn")["status"],303)
         self.assertEqual(self.request("/vocab.json")["status"],403)
         self.assertEqual(self.request("/api/status")["status"],403)
         self.assertEqual(self.request("/api/progress","POST",{"revision":1,"state":state})["status"],403)
         self.assertEqual(json.loads(self.request("/progress-export")["body"]),state)
-        with server.db() as c:c.execute("UPDATE users SET access_end=? WHERE username=?",(server.now()+30*server.DAY,"learner_one"))
+        self.assertEqual(self.request("/redeem","POST",{"invite":"example_invite"})["status"],400)
+        self.assertEqual(self.request("/redeem","POST",{"invite":"invalid"})["status"],400)
+        self.assertEqual(self.request("/redeem","POST",{"invite":self.invite("renewal_invite")})["status"],303)
+        self.assertEqual(self.request("/redeem","POST",{"invite":"renewal_invite"})["status"],400)
         self.assertEqual(self.request("/learn")["status"],200)
         self.assertEqual(json.loads(self.request("/progress-export")["body"]),state)
         self.assertEqual(self.request("/signup","POST",{"username":"learner_three","password":"test-only-long-password","invite":"example_invite"})["status"],400)
+        self.assertEqual(self.request("/admin")["status"],403)
+        with server.db() as c:
+            uid=c.execute("SELECT id FROM users WHERE username='learner_one'").fetchone()["id"]
+            c.execute("INSERT INTO admins VALUES (?)",(uid,))
+        self.assertEqual(self.request("/admin")["status"],200)
+        admin_response=self.request("/admin/invite","POST")
+        self.assertEqual(admin_response["status"],200)
+        self.assertIn("新邀请码（只显示一次）",admin_response["body"].decode())
+        self.assertEqual(self.request("/admin/invite","POST",origin="https://another.example")["status"],403)
+        self.assertEqual(self.request("/admin/revoke","POST",{"id":uid})["status"],303)
+        self.assertEqual(self.request("/vocab.json")["status"],403)
+        self.assertEqual(self.request("/redeem","POST",{"invite":self.invite("after_revoke")})["status"],303)
         # Save a generated learning page for optional JavaScript syntax checking.
         sample=self.request("/learn")["body"].decode()
         out=os.environ.get("VL_CHECK_PAGE")
