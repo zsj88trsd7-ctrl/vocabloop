@@ -1,6 +1,6 @@
-"""VocabLoop invite-only membership pilot; WSGI application, SQLite persistence.
+"""VocabLoop invite-only learning access; WSGI application, SQLite persistence.
 Local demo only via python server.py serve. For public hosting use a reviewed HTTPS WSGI deployment.
-No real payments, billing credentials or payment provider integration.
+No payment collection or billing. A one-time invite grants 30 days of learning access.
 """
 import argparse
 import hashlib
@@ -42,6 +42,7 @@ CREATE TABLE IF NOT EXISTS users(id INTEGER PRIMARY KEY, username TEXT UNIQUE CO
 CREATE TABLE IF NOT EXISTS invites(digest TEXT PRIMARY KEY,expires INTEGER NOT NULL,used_by INTEGER REFERENCES users(id));
 CREATE TABLE IF NOT EXISTS sessions(digest TEXT PRIMARY KEY,user_id INTEGER NOT NULL REFERENCES users(id),expires INTEGER NOT NULL);
 CREATE TABLE IF NOT EXISTS attempts(bucket TEXT PRIMARY KEY, window INTEGER NOT NULL,count INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS admins(user_id INTEGER PRIMARY KEY REFERENCES users(id));
 """
 def now(): return int(time.time())
 def hash_token(value): return hashlib.sha256(value.encode()).hexdigest()
@@ -95,16 +96,27 @@ def rate_ok(conn, env, username):
 def esc(s): return html.escape(str(s),quote=True)
 def page(body, title="VocabLoop"):
     return f'<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)}</title><style>{CSS}</style><main class="wrap"><h1>🌸 VocabLoop</h1><small>Little steps, big progress.</small>{body}</main></html>'
-def account_page(user):
+def account_page(user,notice=""):
     until=max(user["trial_end"],user["access_end"])
     remaining=max(0,(until-now()+DAY-1)//DAY)
-    status="会员学习权限" if user["access_end"]>now() else ("免费试用中" if active(user) else "学习权限已到期")
-    date=datetime.fromtimestamp(until,timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-    button='<a class="button" href="/learn">继续学习</a>' if active(user) else '<p class="notice">请联系网站运营者了解后续续费安排。当前不收款，也不会自动扣费。</p>'
-    return page(f'<section><small>{esc(user["username"])}</small><h2>{status}</h2><div class="price">{remaining}<small> 天剩余</small></div><p>权限有效至 {date}</p>{button}<form action="/logout" method="post"><button class="secondary">退出账号</button></form></section><section><h2>正式会员</h2><div class="price">¥20<small> / 月（计划价格）</small></div><p>免费试用结束后由你主动决定是否继续。当前为邀请制试用，支付功能尚未开放。</p><a href="/progress-export">下载我的学习记录</a></section>')
+    status="学习权限已开通" if active(user) else "学习权限已到期"
+    date=datetime.fromtimestamp(until,timezone.utc).strftime("%Y-%m-%d %H:%M UTC") if until else "未开通"
+    button='<a class="button" href="/learn">继续学习</a>' if active(user) else '<p class="notice">请向管理员获取新的邀请码，开通后可继续使用原来的学习进度。</p>'
+    note=f'<p class="notice">{esc(notice)}</p>' if notice else ""
+    return page(f'<section><small>{esc(user["username"])}</small><h2>{status}</h2><div class="price">{remaining}<small> 天剩余</small></div><p>权限有效至 {date}</p>{button}{note}</section><section><h2>使用邀请码</h2><p>邀请码仅限使用一次，兑换后延长30天学习权限。</p><form action="/redeem" method="post"><label>邀请码</label><input name="invite" required maxlength="100" autocomplete="off"><button>兑换邀请码</button></form><a href="/progress-export">下载我的学习记录</a><form action="/logout" method="post"><button class="secondary">退出账号</button></form></section>')
+def is_admin(conn,u):
+    return bool(u and conn.execute("SELECT 1 FROM admins WHERE user_id=?",(u["id"],)).fetchone())
+def admin_page(conn,token=""):
+    items=[]
+    for u in conn.execute("SELECT id,username,trial_end,access_end FROM users ORDER BY created DESC LIMIT 500"):
+        days=max(0,(max(u["trial_end"],u["access_end"])-now()+DAY-1)//DAY)
+        status=f"{days} 天有效" if active(u) else "已到期"
+        items.append(f'<article style="border-top:1px solid #f1dce6;padding:12px 0"><b>{esc(u["username"])}</b> · {status}<form method="post" action="/admin/revoke"><input type="hidden" name="id" value="{u["id"]}"><button class="secondary">撤销学习权限</button></form></article>')
+    generated=f'<p class="notice">新邀请码（只显示一次）：<strong style="overflow-wrap:anywhere">{esc(token)}</strong><br>请私下发给受邀用户，有效期7天。</p>' if token else ""
+    return page(f'<section><h2>邀请码管理</h2><p>每个码仅能兑换一次，开通或延长30天。网站不收款。</p>{generated}<form action="/admin/invite" method="post"><button>生成一个新邀请码</button></form><a class="button secondary" href="/">返回账号</a></section><section><h2>账号权限</h2>{"".join(items) or "<p>尚无账号</p>"}</section>')
 def auth_page(mode="login",error=""):
     signup=mode=="signup"
-    return page(f'<section><h2>{"开启30天免费试用" if signup else "欢迎回来"}</h2>{"<p class=error>"+esc(error)+"</p>" if error else ""}<form action="/{mode}" method="post"><label>用户名</label><input name="username" required minlength="3" maxlength="32" pattern="[a-zA-Z0-9_]+" autocomplete="username" placeholder="英文字母、数字或下划线"><label>密码</label><input type="password" name="password" required minlength="12" maxlength="128" autocomplete="{"new-password" if signup else "current-password"}" placeholder="至少12个字符">{"<label>试用邀请码</label><input name=invite required maxlength=100 autocomplete=off>" if signup else ""}<button>{"注册并开始试用" if signup else "登录"}</button></form><p>{"已有账号？ <a href=/login>登录</a>" if signup else "没有账号？ <a href=/signup>免费试用</a>"}</p></section><section><div class="price">¥0<small> / 首30天</small></div><p>试用期内不限学习功能。之后计划 ¥20/月，试用无需提供支付信息，不自动续费。</p><ul><li>中一至中四英文与学科词汇</li><li>每日学习、循环复习和测试</li><li>账号学习进度同步</li></ul><small>邀请制试用 · 目前不接受付款</small></section>')
+    return page(f'<section><h2>{"凭邀请码开通" if signup else "VocabLoop 私人学习入口"}</h2>{"<p class=error>"+esc(error)+"</p>" if error else ""}<form action="/{mode}" method="post"><label>用户名</label><input name="username" required minlength="3" maxlength="32" pattern="[a-zA-Z0-9_]+" autocomplete="username" placeholder="英文字母、数字或下划线"><label>密码</label><input type="password" name="password" required minlength="12" maxlength="128" autocomplete="{"new-password" if signup else "current-password"}" placeholder="至少12个字符">{"<label>邀请码</label><input name=invite required maxlength=100 autocomplete=off>" if signup else ""}<button>{"开通学习权限" if signup else "登录"}</button></form><p>{"已开通？ <a href=/login>登录</a>" if signup else "持有邀请码？ <a href=/signup>立即开通</a>"}</p></section><section><h2>仅限受邀用户</h2><p>没有邀请码无法注册、访问词库或学习。每个邀请码可开通30天使用权限；网站不收款，也不会自动续费。</p><ul><li>中一至中四英文与学科词汇</li><li>每日学习、循环复习和测试</li><li>账号学习进度同步</li></ul></section>')
 def json_script(value):
     return json.dumps(value,ensure_ascii=False,separators=(",",":")).replace("<","\\u003c").replace(">","\\u003e").replace("&","\\u0026").replace("\u2028","\\u2028").replace("\u2029","\\u2029")
 def patch_once(source,old,new):
@@ -198,7 +210,7 @@ def application(env,start):
                 if not i: return response(start,"400 Bad Request",auth_page(mode,"邀请码无效、已使用或已过期。"))
                 if conn.execute("SELECT 1 FROM users WHERE username=?",(name,)).fetchone(): return response(start,"409 Conflict",auth_page(mode,"用户名不可用。"))
                 t=now()
-                uid=conn.execute("INSERT INTO users(username,salt,digest,created,trial_end) VALUES (?,?,?,?,?)",(name,salt,digest,t,t+30*DAY)).lastrowid
+                uid=conn.execute("INSERT INTO users(username,salt,digest,created,trial_end,access_end) VALUES (?,?,?,?,?,?)",(name,salt,digest,t,0,t+30*DAY)).lastrowid
                 conn.execute("UPDATE invites SET used_by=? WHERE digest=?",(uid,hash_token(invite)))
                 conn.commit()
             else:
@@ -209,11 +221,36 @@ def application(env,start):
             # Replace any current session; never persist passwords or raw session tokens.
             conn.execute("DELETE FROM sessions WHERE digest=?",(hash_token(token_from(env)),))
             return redirect(start,"/",[("Set-Cookie",new_session(conn,uid))])
+        if method=="POST" and path=="/redeem":
+            if not u: return redirect(start,"/login")
+            if not rate_ok(conn,env,u["username"]): return response(start,"429 Too Many Requests",account_page(u,"尝试过多，请5分钟后重试。"))
+            invite=parse_qs(body(env).decode(),keep_blank_values=True).get("invite",[""])[0]
+            if len(invite)>100: return response(start,"400 Bad Request",account_page(u,"邀请码无效。"))
+            conn.execute("BEGIN IMMEDIATE")
+            code=conn.execute("SELECT * FROM invites WHERE digest=? AND used_by IS NULL AND expires>?",(hash_token(invite),now())).fetchone()
+            if not code: return response(start,"400 Bad Request",account_page(u,"邀请码无效、已使用或已过期。"))
+            conn.execute("UPDATE invites SET used_by=? WHERE digest=?",(u["id"],hash_token(invite)))
+            conn.execute("UPDATE users SET access_end=max(trial_end,access_end,?)+? WHERE id=?",(now(),30*DAY,u["id"]))
+            conn.commit()
+            return redirect(start,"/")
         if method=="POST" and path=="/logout":
             conn.execute("DELETE FROM sessions WHERE digest=?",(hash_token(token_from(env)),));conn.commit()
             return redirect(start,"/login",[("Set-Cookie",cookie("",0))])
+        if path in ("/admin","/admin/invite","/admin/revoke"):
+            if not is_admin(conn,u): return response(start,"403 Forbidden","Access denied")
+            if method=="GET" and path=="/admin": return response(start,"200 OK",admin_page(conn))
+            if method=="POST" and path=="/admin/invite":
+                code=secrets.token_urlsafe(18)
+                conn.execute("INSERT INTO invites VALUES (?,?,NULL)",(hash_token(code),now()+7*DAY));conn.commit()
+                return response(start,"200 OK",admin_page(conn,code))
+            if method=="POST" and path=="/admin/revoke":
+                uid=int(parse_qs(body(env).decode()).get("id",["0"])[0])
+                conn.execute("UPDATE users SET trial_end=0,access_end=0 WHERE id=?",(uid,));conn.commit()
+                return redirect(start,"/admin")
         if method=="GET" and path in ("/","/login","/signup"):
-            return response(start,"200 OK",account_page(u) if u else auth_page("signup" if path=="/signup" else "login"))
+            content=account_page(u) if u else auth_page("signup" if path=="/signup" else "login")
+            if is_admin(conn,u): content=content.replace("</main>",'<a class="button secondary" href="/admin">管理邀请码</a></main>')
+            return response(start,"200 OK",content)
         if method=="GET" and path=="/progress-export" and u:
             return response(start,"200 OK",u["progress"] or "{}", "application/json", [("Content-Disposition",'attachment; filename="vocabloop-progress.json"')])
         if path in ("/learn","/vocab.json","/index 4.html","/api/status","/api/progress"):
@@ -242,6 +279,8 @@ def cli():
     p=argparse.ArgumentParser(description=__doc__);sub=p.add_subparsers(dest="cmd",required=True)
     sub.add_parser("serve");inv=sub.add_parser("invite");inv.add_argument("--days",type=int,default=7)
     grant=sub.add_parser("extend");grant.add_argument("username");grant.add_argument("--days",type=int,default=30)
+    revoke=sub.add_parser("revoke");revoke.add_argument("username")
+    admin=sub.add_parser("make-admin");admin.add_argument("username")
     sub.add_parser("members")
     args=p.parse_args()
     if args.cmd=="serve":
@@ -257,6 +296,14 @@ def cli():
                 if not 1<=args.days<=366: raise SystemExit("Choose 1–366 days.")
                 n=conn.execute("UPDATE users SET access_end=max(trial_end,access_end,?)+? WHERE username=?",(now(),args.days*DAY,args.username)).rowcount
                 print("Access extended." if n else "User not found.")
+            elif args.cmd=="make-admin":
+                u=conn.execute("SELECT id FROM users WHERE username=?",(args.username,)).fetchone()
+                if not u: raise SystemExit("User not found. Register the administrator account first.")
+                conn.execute("INSERT OR IGNORE INTO admins VALUES (?)",(u["id"],))
+                print("Administrator enabled.")
+            elif args.cmd=="revoke":
+                n=conn.execute("UPDATE users SET trial_end=0,access_end=0 WHERE username=?",(args.username,)).rowcount
+                print("Learning access revoked." if n else "User not found.")
             else:
                 for u in conn.execute("SELECT username,trial_end,access_end FROM users ORDER BY created"):
                     print(u["username"], "active" if active(u) else "expired",datetime.fromtimestamp(max(u["trial_end"],u["access_end"]),timezone.utc).isoformat())
