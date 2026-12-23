@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026-12-22.1",
+  "version": "2026-12-22.3",
   "words": [
     {
       "word": "reluctant",
@@ -1811,7 +1811,8 @@
       "word": "embody",
       "pos": "v.",
       "meaning": "体现",
-      "example": "Her actions embody courage."
+      "example": "Her actions embody courage.",
+      "root": "em-（en- 在 b 前的变体，表示使成为）+ body（身体、实体）；使抽象概念得到具体体现。"
     },
     {
       "word": "emerge",
@@ -1883,7 +1884,8 @@
       "word": "enrich",
       "pos": "v.",
       "meaning": "丰富",
-      "example": "Travel can enrich our understanding."
+      "example": "Travel can enrich our understanding.",
+      "root": "en-（使成为）+ rich（丰富的）；使……变得丰富。"
     },
     {
       "word": "entail",
